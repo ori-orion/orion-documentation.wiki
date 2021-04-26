@@ -1,3 +1,3 @@
 Welcome to the orion-documentation wiki!
 
-Please see the sidebar for documentation
+If you create new documentation, please add it in the appropriate place in the sidebar.
