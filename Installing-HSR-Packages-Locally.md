@@ -19,8 +19,8 @@ appropriate network interface for your device. You can use `netstat -i`  to list
 # please set network-interface
 network_if=eno1
  
-if [ -e /opt/ros/kinetic/setup.bash ] ; then
-    source /opt/ros/kinetic/setup.bash
+if [ -e /opt/ros/melodic/setup.bash ] ; then
+    source /opt/ros/melodic/setup.bash
 else
     echo "ROS packages are not installed."
 fi
