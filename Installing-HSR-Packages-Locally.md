@@ -9,7 +9,7 @@ This will allow you to run the HSR simulation, as well as run remote ROS with th
     * ```wget https://hsr-user:jD3k4G2e@packages.hsr.io/tmc.key -O - | sudo apt-key add -```
     * ```wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -```
     * ```sudo apt-get update```
-    * ```sudo apt-get install ros-melodic-tmc-desktop-full``` (if you don't already have ROS installed).
+    * ```sudo apt-get install ros-melodic-tmc-desktop-full```.
 
 
 3. Add the lines below to your `bashrc`. Note that where this example has `eno1`, you will need to find the 
