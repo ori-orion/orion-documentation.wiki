@@ -2,7 +2,7 @@
 
 ## Creating Occupancy Map
 SSH into the HSR and run the following commands:
-1. `source /opt/ros/kinetic/setup.bash`
+1. `source /opt/ros/melodic/setup.bash`
 2. `rosnode kill /pose_integrator`
 3. Run one of the following:
     * `rosrun hector_mapping hector_mapping _map_size:=2048 _map_resolution:=0.05 _pub_map_odom_transform:=true _scan_topic:=/hsrb/base_scan _use_tf_scan_transformation:=false _map_update_angle_thresh:=2.0 _map_update_distance_thresh:=0.10 _scan_subscriber_queue_size:=1 _update_factor_free:=0.39 _update_factor_occupied:=0.85 _base_frame:=base_range_sensor_link`
