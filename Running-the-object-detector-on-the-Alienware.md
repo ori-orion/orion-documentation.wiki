@@ -1,0 +1,27 @@
+Requires:
+- Tensorflow
+- `orion-recognition` to be on the `clarissa` branch (as of 07/06/21).
+
+## Window 1
+* `source robocup_ws/devel/setup.bash` 
+* `source activate tf2`
+* `rosrun orion_recognition bbox_publisher_node.py`
+
+
+## Window 2
+* `source robocup_ws/devel/setup.bash`
+* `source activate tf2`
+* `rosrun orion_recognition detection_tf_publisher_node.py`
+
+## Window 3
+* `hsrb_mode`
+* `rqt_image_view`
+
+## Window 4
+* `nvidia-msi`
+
+## Window 5 (Pose detection)
+* `hsrb_mode`
+* `source robocup_ws/devel/setup.bash`
+* `source activate tf2`
+* `rosrun orion_recognition pose_tf_publisher_node.py`
