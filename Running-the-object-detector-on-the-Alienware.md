@@ -3,12 +3,14 @@ Requires:
 - `orion-recognition` to be on the `clarissa` branch (as of 07/06/21).
 
 ## Window 1
+* `hsrb_mode`
 * `source orion_ws/devel/setup.bash` 
 * `source activate tf2`
 * `rosrun orion_recognition bbox_publisher_node.py`
 
 
 ## Window 2
+* `hsrb_mode`
 * `source orion_ws/devel/setup.bash`
 * `source activate tf2`
 * `rosrun orion_recognition detection_tf_publisher_node.py`
