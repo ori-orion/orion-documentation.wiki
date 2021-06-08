@@ -1,5 +1,5 @@
 Requires:
-- torch, torchvision, cv_bridge, cv2, (Tensorflow?)
+- torch, torchvision, cv_bridge, cv2 (opencv), (Tensorflow?)
 - `orion-recognition` to be on the `clarissa` branch (as of 07/06/21).
 
 ## Window 1
