@@ -1,5 +1,5 @@
 Requires:
-- torch, torchvision, cv_bridge, cv2 (opencv-python), (Tensorflow?)
+- torch, torchvision, cv_bridge (sudo apt install ros-melodic-cv-bridge), cv2 (pip install opencv-python), (Tensorflow?)
 - `orion-recognition` to be on the `clarissa` branch (as of 07/06/21).
 
 ## Window 1
