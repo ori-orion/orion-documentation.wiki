@@ -5,3 +5,5 @@
     * [[Running the Open Day Demo]] 
     * [[Running the object detector on the Alienware]]
     * [[Manipulation Setup]]
+* Equipment
+    * [[ORIon Equipment]]
