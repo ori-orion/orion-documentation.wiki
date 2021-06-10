@@ -6,4 +6,4 @@
     * [[Running the object detector on the Alienware]]
     * [[Manipulation Setup]]
 * Equipment
-    * [[ORIon Equipment]]
+    * [[ORIon Equipment Locations]]
