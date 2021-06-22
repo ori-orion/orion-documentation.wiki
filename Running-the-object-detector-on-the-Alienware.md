@@ -3,27 +3,27 @@ Requires:
 - `conda install pytorch==1.2.0 torchvision==0.4.0 cudatoolkit=10.0 -c pytorch`
 - `orion-recognition` to be on the `clarissa` branch (as of 07/06/21).
 
-## Window 1
+## Window 1 (required to publish bounding boxes)
 * `hsrb_mode`
 * `source orion_ws/devel/setup.bash` 
 * `source activate tf2`
 * `rosrun orion_recognition bbox_publisher_node.py`
 
 
-## Window 2
+## Window 2 (required to publish detections)
 * `hsrb_mode`
 * `source orion_ws/devel/setup.bash`
 * `source activate tf2`
 * `rosrun orion_recognition detection_tf_publisher_node.py`
 
-## Window 3
+## Window 3 (view the objects detected, use for demos/debugging)
 * `hsrb_mode`
 * `rqt_image_view`
 
-## Window 4
+## Window 4 (just needed for GPU stats, not needed for demos)
 * `nvidia-msi`
 
-## Window 5 (Pose detection)
+## Window 5 (Pose detection, not needed currently)
 * `hsrb_mode`
 * `source orion_ws/devel/setup.bash`
 * `source activate tf2`
