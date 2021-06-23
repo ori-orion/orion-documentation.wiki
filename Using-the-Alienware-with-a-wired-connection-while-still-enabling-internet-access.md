@@ -6,27 +6,34 @@ This guide will refer to 3 machines:
 * **The wired machine** (e.g. the Alienware)
 * **The wireless machine** (an optional machine such as a laptop, which is connected to remote ROS to use `rqt_image_view` for example).
 
+## A note on changing networks
+Whenever we take the HSR somewhere new, we will have to connect it to a new wireless network. This will change the IP address. Therefore, each time we connect the HSR to a new network, you may need to go back and adjust some of the setup described below. In particular, if we don't have control over the network, the DHCP lease time may mean the IP address changes when the HSR is rebooted. Keep a note of the current IP address and check it is the same when the HSR is rebooted. If not, change IP addresses in the places they are used below.
+
 ## On the HSR
 1. Ensure the HSR has wireless enabled and is connected to the internet. 
     1. Enable wireless with `sudo enable_wireless`. Reboot **the HSR's** computer after this.
     2. Connect to wireless networks using `wpa_gui`. If you can ping google, this step is complete.
-2. Ensure that the ip and host of the **wired machine** are stored in `/etc/hosts`, e.g. `192.168.94.49 ori-Alienware-17-R5`.
-3. Add an ARP entry so communication works between the **wired machine** and **the HSR**.
-   1. Go to `/etc/network/if-up.d`.
+2. Ensure the firewall is disabled: `sudo ufw disable`.
+3. Ensure that the ip and host of the **wired machine** are stored in `/etc/hosts`, e.g. `192.168.94.49 ori-Alienware-17-R5`.
+4. Add an ARP entry so communication works between the **wired machine** and **the HSR**.
+   1. Go to `/etc/network/if-up.d/add-static-arp`.
    2. Add a line in the script that looks like: `arp -i enp4s0 -s <wired_machine_hostname> <wired_machine_mac_address>`. Reboot **the HSR's** computer after doing this.
+   3. Should the `add-static-arp` script not exist, create it with the first line `#!/bin/sh` and make it executable: `sudo chmod +x add-static-arp`.
 
 ## On the wired machine
 1. Turn off any wireless connection to ensure we are working via ethernet.
-2. Make sure that the HSR is in `etc/hosts` as `hsrb`.
-3. Provide a static ip address for **the wired machine**, ensuring this address is on the same subnet as the HSR.
+2. Ensure the firewall is disabled: `sudo ufw disable`.
+3. Make sure that the HSR is in `etc/hosts` as `hsrb`.
+4. Provide a static ip address for **the wired machine**, ensuring this address is on the same subnet as the HSR.
     1. Add the following to `/etc/network/interfaces`: 
     ```auto <nw interface>
    iface <nw interface> inet static
    address <ip address, e.g. 192.168.94.49>
    netmask 255.255.255.0```
-4. Restart **the wired machine**.
+5. Restart **the wired machine**.
 
 ## On the wireless machine
 1. Ensure both **the HSR** (as `hsrb`) and **the wired machine** (as its hostname) are in the `/etc/hosts` file of **the wireless machine**.
+2. Ensure the firewall is disabled: `sudo ufw disable`.
 
 
