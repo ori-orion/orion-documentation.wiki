@@ -5,5 +5,6 @@
     * [[Running the Open Day Demo]] 
     * [[Running the object detector on the Alienware]]
     * [[Manipulation Setup]]
+    * [[Using the Alienware with a wired connection while still enabling internet access]]
 * Equipment
     * [[ORIon Equipment Locations]]
