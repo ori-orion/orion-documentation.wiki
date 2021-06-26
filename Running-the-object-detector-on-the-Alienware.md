@@ -4,14 +4,18 @@ Requires:
 - `orion-recognition` to be on the `clarissa` branch (as of 07/06/21).
 
 # Option 1: The quick way
-Run `rosrun orion_recognition start_vision.tmux`. You may wish to set the `$ORION_WS` environment variable to something else if not running on the Alienware.
+Run `rosrun orion_recognition start_vision.tmux`. 
 
-## Visualise bounding boxes
+This starts the vision system running, but this may take a minute or two.
+
+You may wish to set the `$ORION_WS` environment variable to something else if not running on the Alienware.
+
+## (Optional) Visualise bounding boxes
 * Attach to the tmux session: `tmux a`.
 * Go to window `2`.
 * Press `Enter` to run `rqt_image_view`.
 
-## Get GPU Stats
+## (Optional) Get GPU Stats
 * Attach to the tmux session: `tmux a`
 * Go to window `3`.
 * Press `Enter` to run `nvidia-smi`.
