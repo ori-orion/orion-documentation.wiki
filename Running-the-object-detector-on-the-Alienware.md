@@ -3,6 +3,26 @@ Requires:
 - `conda install pytorch==1.2.0 torchvision==0.4.0 cudatoolkit=10.0 -c pytorch`
 - `orion-recognition` to be on the `clarissa` branch (as of 07/06/21).
 
+# Option 1: The quick way
+Run `rosrun orion_recognition start_vision.tmux`. You may wish to set the `$ORION_WS` environment variable to something else if not running on the Alienware.
+
+## Visualise bounding boxes
+* Attach to the tmux session: `tmux a`.
+* Go to window `2`.
+* Press `Enter` to run `rqt_image_view`.
+
+## Get GPU Stats
+* Attach to the tmux session: `tmux a`
+* Go to window `3`.
+* Press `Enter` to run `nvidia-smi`.
+
+## (Optional) Run human pose detector
+* Attach to the tmux session: `tmux a`
+* Go to window `4`.
+* Press `Enter` to run `rosrun orion_recognition pose_tf_publisher_node.py`.
+
+# Option 2: The manual way
+
 ## Window 1 (required to publish bounding boxes)
 * `hsrb_mode`
 * `source orion_ws/devel/setup.bash` 
