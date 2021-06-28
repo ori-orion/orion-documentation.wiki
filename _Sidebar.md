@@ -8,3 +8,5 @@
     * [[Using the Alienware with a wired connection while still enabling internet access]]
 * Equipment
     * [[ORIon Equipment Locations]]
+* Troubleshooting
+    * [[Setting a Ubuntu Laptop so that it doesn't suspend when the lid is closed]]
