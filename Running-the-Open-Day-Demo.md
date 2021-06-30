@@ -17,3 +17,6 @@ the emergency stop, you will need to re-localise!
 9. When ready to run the demo, in window `5` run `rosrun state_machines open_day_demo.py`. This will start the demo.
 10. If everything is successful, to run again, you will only need to rerun the `open_day_demo.py` script in
 window `5`!
+
+## Keeping an eye on power levels
+Subscribe to `/laptop_battery_check` to keep an eye on the Alienware's quickly depleting power levels.
