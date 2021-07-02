@@ -8,8 +8,11 @@ demo.
 1. Start up the vision system on the Alienware: [[Running the object detector on the Alienware]]
 1. On the laptop (not the Alienware if it is mounted to the HSR), open a terminal and type `hsrb_mode`.
 2. Then type: ```rviz -d `rospack find hsrb_common_launch`/config/hsrb_display_full_hsrb.rviz```
-3. In RViz, click the 2d initial pose button on the top of the screen and click on the true location of
+3. Set the initial pose (two options):
+    1. In RViz, click the 2d initial pose button on the top of the screen and click on the true location of
 the robot and move the arrow to give it an orientation. Note that if you need to stop the robot with
+the emergency stop, you will need to re-localise! 
+    2. Run `rosrun orion_hsr_bringup set_hsr_initial_pose.py`. Either run as is to use the pose hard coded in the script or run `rosrun orion_hsr_bringup set_hsr_initial_pose.py px py pz ox oy oz ow` to run it with a bespoke pose. Note that if you need to stop the robot with
 the emergency stop, you will need to re-localise! 
 4. In a new window, type `ssh administrator@hsrb` (password is `password`).
 5. Now run `rosrun orion_hsr_bringup open_day_start.tmux`. If you need to stop the tmux session at any point, call `tmux kill-server`.
