@@ -4,6 +4,10 @@
 **Keep the HSR and Alienware on charge** whenever you can, but don't let it be on charge when you're running the
 demo.
 
+## Setting up objects
+* Potted plant should be fairly central in the robot's field of view.
+* Bottle should have upper AR marker visible (`ar_marker/151`).
+
 ## Steps to run the demo
 1. Start up the vision system on the Alienware: [[Running the object detector on the Alienware]]
 1. On the laptop (not the Alienware if it is mounted to the HSR), open a terminal and type `hsrb_mode`.
