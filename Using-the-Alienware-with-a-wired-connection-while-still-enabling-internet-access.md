@@ -42,7 +42,7 @@ In the past, setting the static IP this way has caused issues resolving domain n
 2. Ensure the firewall is disabled: `sudo ufw disable`.
 3. Make sure that the HSR is in `/etc/hosts` as `hsrb`.
 4. Provide a static ip address for **the wired machine**, ensuring this address is on the same subnet as the HSR.
-    1. Add the following to `/etc/network/interfaces` (**NOTE: It may be preferable to do this via network manager instead**): 
+    1. Add the following to `/etc/network/interfaces` (**NOTE: It may be preferable to do this via network manager instead: `nm-connection-editor`**): 
     ```auto <nw interface>
    iface <nw interface> inet static
    address <ip address, e.g. 192.168.94.49>
