@@ -9,6 +9,23 @@ This guide will refer to 3 machines:
 ## A note on changing networks
 Whenever we take **the HSR** somewhere new, we will have to connect it to a new wireless network. This will change the IP address. Therefore, each time we connect **the HSR** to a new network, you may need to go back and adjust some of the setup described below. In particular, if we don't have control over the network, the DHCP lease time may mean the IP address changes when the HSR is rebooted. Keep a note of the current IP address and check it is the same when **the HSR** is rebooted. If not, change IP addresses in the places they are used below.
 
+### Setting the HSR to have a static IP
+When changing networks, it is therefore useful to set the HSR to a static IP, if possible.
+To do this, you will need to make the following changes in `/etc/network/interfaces`:
+* Comment out the line `iface wlp3s0 inet dhcp`.
+* Replace this with the line `iface wlp3s0 inet static`.
+* Then add the following lines underneath:
+    ```
+    address ***.***.***.***
+    gateway ***.***.***.***
+    netmask ***.***.***.***
+    dns-nameservers ***.***.***.***, ***.***.***.***
+    ```
+
+After making these changes reboot the HSR.
+
+In the past, setting the static IP this way has caused issues resolving domain names. To fix this, go to `/etc/resolv/resolvconf/resolv.conf.d/head` and add the line `nameserver 8.8.8.8`. This will set the nameserver to Google's nameserver. Reboot the HSR after doing this.
+
 ## On the HSR
 1. Ensure **the HSR** has wireless enabled and is connected to the internet. 
     1. Enable wireless with `sudo enable_wireless`. Reboot **the HSR's** computer after this.
