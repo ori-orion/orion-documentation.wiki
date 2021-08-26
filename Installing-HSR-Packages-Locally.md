@@ -1,7 +1,7 @@
 # Installing HSR Packages Locally
 This will allow you to run the HSR simulation, as well as run remote ROS with the HSR.
 
-1. Install ROS – currently `ros-melodic-desktop-full` - see http://wiki.ros.org/kinetic/Installation/Ubuntu
+1. Install ROS – currently `ros-noetic-desktop-full` - see https://wiki.ros.org/noetic/Installation/Ubuntu
 2. Add sources following the list of commands below:
     * ```sudo sh -c 'echo "deb https://hsr-user:jD3k4G2e@packages.hsr.io/ros/ubuntu `lsb_release -cs` main" > /etc/apt/sources.list.d/tmc.list'```
     * ```sudo sh -c 'echo "deb https://hsr-user:jD3k4G2e@packages.hsr.io/tmc/ubuntu `lsb_release -cs` multiverse main" >> /etc/apt/sources.list.d/tmc.list'```
@@ -9,18 +9,17 @@ This will allow you to run the HSR simulation, as well as run remote ROS with th
     * ```wget https://hsr-user:jD3k4G2e@packages.hsr.io/tmc.key -O - | sudo apt-key add -```
     * ```wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -```
     * ```sudo apt-get update```
-    * ```sudo apt-get install ros-melodic-tmc-desktop-full```.
+    * ```sudo apt-get install ros-noetic-tmc-desktop-full```  (this is the HSR ROS packages from Toyota Motor Corporation).
 
 
-3. Add the lines below to your `bashrc`. Note that where this example has `eno1`, you will need to find the 
-appropriate network interface for your device. You can use `netstat -i`  to list the network interfaces.
+3. Add the lines below to your `~/.bashrc` file (use `sudo subl ~/.bashrc` or another text editor eg nano, vi, vim). Note that where this example has `eno1`, you will need to find the appropriate network interface for your device. You can use `netstat -i`  to list the network interfaces.
 
 ```
 # please set network-interface
 network_if=eno1
  
-if [ -e /opt/ros/melodic/setup.bash ] ; then
-    source /opt/ros/melodic/setup.bash
+if [ -e /opt/ros/noetic/setup.bash ] ; then
+    source /opt/ros/noetic/setup.bash
 else
     echo "ROS packages are not installed."
 fi
@@ -36,5 +35,5 @@ export ROS_HOME=~/.ros
 alias sim_mode='export ROS_MASTER_URI=http://localhost:11311 export PS1="\[\033[44;1;37m\]<local>\[\033[0m\]\w$ "'
 alias hsrb_mode='export ROS_MASTER_URI=http://hsrb:11311 export PS1="\[\033[41;1;37m\]<hsrb>\[\033[0m\]\w$ "'
 ```
-4. Add the alias `hsrb` to `/etc/hosts`. You may need to add your machine to the HSR's hosts file too. The HSR's IP address in the ORI should be `192.168.94.121` but this may change. Check on the HSR to be sure.
+4. Add the alias `hsrb` to the `/etc/hosts` file. You may need to add your machine to the HSR's hosts file too. The HSR's IP address in the ORI should be `192.168.94.121` but this may change. Check on the HSR to be sure.
 5. Launch an existing world to test that everything is working, e.g. `roslaunch hsrb_gazebo_launch hsrb_megaweb2015_world.launch`
