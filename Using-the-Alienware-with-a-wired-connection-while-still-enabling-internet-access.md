@@ -26,6 +26,8 @@ After making these changes reboot the HSR.
 
 In the past, setting the static IP this way has caused issues resolving domain names. To fix this, go to `/etc/resolv/resolvconf/resolv.conf.d/head` and add the line `nameserver 8.8.8.8`. This will set the nameserver to Google's nameserver. Reboot the HSR after doing this.
 
+If you need to connect to a hidden network, see the solution in [this forum post](https://unix.stackexchange.com/questions/333367/what-is-the-wpa-supplicant-configuration-file-for-a-hidden-network-without-passw).
+
 ## On the HSR
 1. Ensure **the HSR** has wireless enabled and is connected to the internet. 
     1. Enable wireless with `sudo enable_wireless`. Reboot **the HSR's** computer after this.
