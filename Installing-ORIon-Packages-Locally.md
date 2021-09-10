@@ -90,6 +90,7 @@ sudo apt install python3-catkin-tools python3-osrf-pycommon
 ```
 
 # Running
+TODO - check that this is the correct thing to run
 ```
-rosrun state_machines open_day_demo.py
+rosrun orion_hsr_bringup open_day_start.tmux
 ```
