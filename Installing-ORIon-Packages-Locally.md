@@ -1,4 +1,4 @@
-**IN-PROGRESS**
+**WORK-IN-PROGRESS - NOT YET READY FOR USE**
 
 This will allow you to run the ori-orion code on your computer.
 
