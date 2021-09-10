@@ -72,7 +72,7 @@ From the `orion_ws` base folder, run the following (common errors are listed bel
 ```
 catkin build
 ```
-## python3-catkin-tools package not found error
+## Error: python3-catkin-tools package not found
 If you dont have python3-catkin-tooks installed yet, you can do by running:
 ```
 sudo apt install python3-catkin-tools python3-osrf-pycommon
