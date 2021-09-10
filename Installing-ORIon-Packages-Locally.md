@@ -23,11 +23,33 @@ Make a `src` folder to contain the source files for the packages:
 mkdir src
 ```
 # Downloading the packages
+TODO - replace with script to automate
 ```
+git clone git@github.com:ori-orion/orion_hsr.git
+git clone git@github.com:ori-orion/orion_behaviours.git
+git clone git@github.com:ori-orion/moveit_grasps.git
+git clone git@github.com:ori-orion/orion_speech_recognition.git
+git clone git@github.com:ori-orion/orion_object_recognition.git
+git clone git@github.com:ori-orion/orion_manipulation.git
+git clone git@github.com:ori-orion/orion_semantic_map.git
+git clone git@github.com:ori-orion/strands_navigation_priv.git
+git clone git@github.com:ori-orion/tmc_darknet.git
+git clone git@github.com:ori-orion/tmc_darknet_ros.git
+git clone git@github.com:ori-orion/hsrb_tk1_tutorials.git
+git clone git@github.com:ori-orion/orion_tdp.git
+git clone git@github.com:ori-orion/orion_hsrb_manual.git
+git clone git@github.com:ori-orion/orion_recognition.git
 git clone git@github.com:ori-orion/orion_task_level_planning.git
+git clone git@github.com:ori-orion/hsrb_samples.git
 git clone git@github.com:ori-orion/orion_actions.git
-git clone git@github.com:ori-orion/orion_apps.git
+git clone git@github.com:ori-orion/openni2_camera.git
+git clone git@github.com:ori-orion/rgbd_launch.git
+git clone git@github.com:ori-orion/gpd.git
 git clone git@github.com:ori-orion/strands_navigation.git
+git clone git@github.com:ori-orion/strands_executive.git
+git clone git@github.com:ori-orion/orion_apps.git
+git clone git@github.com:ori-orion/orion_docker.git
+git clone git@github.com:ori-orion/orion-documentation.git
 ```
 
 Maybe need the mongodb_store repo
