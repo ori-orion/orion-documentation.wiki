@@ -6,10 +6,9 @@ This will allow you to run the ori-orion code on your computer.
 This guide assumes you have completed the instructions here: [Installing HSR Packages Locally](Installing-HSR-Packages-Locally).
 
 Other software dependencies
+For strands
 ```
-sudo apt-get install python3-pymongo mongodb
-
-python3 -m pip install pymongo #I don't think this worked?
+sudo apt-get install python3-pymongo mongodb mongodb-dev
 ```
 
 # Preparing your workspace
