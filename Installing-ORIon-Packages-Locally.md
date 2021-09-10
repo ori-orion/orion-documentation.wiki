@@ -7,7 +7,8 @@ This guide assumes you have completed the instructions here: [Installing HSR Pac
 
 Other software dependencies
 ```
-sudo apt-get install python3-pymongo mongodb  #maybe?
+sudo apt-get install python3-pymongo mongodb
+
 python3 -m pip install pymongo #I don't think this worked?
 ```
 
@@ -51,6 +52,16 @@ git clone git@github.com:ori-orion/orion_apps.git
 git clone git@github.com:ori-orion/orion_docker.git
 git clone git@github.com:ori-orion/orion-documentation.git
 ```
+
+Install software dependencies of the source packages by using rosdep from the 'orion_ws' base directory:
+'''
+rosdep install --from-paths src --ignore-src -r -y
+'''
+
+Check your outstanding dependencies:
+'''
+rosdep check --from-paths src --ignore-src -r -y
+'''
 
 Maybe need the mongodb_store repo
 ```
