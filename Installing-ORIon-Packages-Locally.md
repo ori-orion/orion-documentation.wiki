@@ -52,15 +52,15 @@ git clone git@github.com:ori-orion/orion_docker.git
 git clone git@github.com:ori-orion/orion-documentation.git
 ```
 
-Install software dependencies of the source packages by using rosdep from the 'orion_ws' base directory:
-'''
+Install software dependencies of the source packages by using rosdep from the `orion_ws` base directory:
+```
 rosdep install --from-paths src --ignore-src -r -y
-'''
+```
 
 Check your outstanding dependencies:
-'''
+```
 rosdep check --from-paths src --ignore-src -r -y
-'''
+```
 
 Maybe need the mongodb_store repo
 ```
