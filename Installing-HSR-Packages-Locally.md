@@ -36,4 +36,4 @@ alias sim_mode='export ROS_MASTER_URI=http://localhost:11311 export PS1="\[\033[
 alias hsrb_mode='export ROS_MASTER_URI=http://hsrb:11311 export PS1="\[\033[41;1;37m\]<hsrb>\[\033[0m\]\w$ "'
 ```
 4. Add the alias `hsrb` to the `/etc/hosts` file. You may need to add your machine to the HSR's hosts file too. The HSR's IP address in the ORI should be `192.168.94.121` but this may change. Check on the HSR to be sure.
-5. Launch an existing world to test that everything is working, e.g. `roslaunch hsrb_gazebo_launch hsrb_megaweb2015_world.launch`
+5. Launch an existing world to test that everything is working, e.g. `roslaunch hsrb_gazebo_launch hsrb_megaweb2015_world.launch`. Note that you need to click play on the Gazebo user-interface for the simulation to un-pause.
