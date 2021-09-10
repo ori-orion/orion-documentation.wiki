@@ -6,10 +6,15 @@ This will allow you to run the ori-orion code on your computer.
 This guide assumes you have completed the instructions here: [Installing HSR Packages Locally](Installing-HSR-Packages-Locally).
 
 Other software dependencies
-For strands
+For STRANDS
 ```
 sudo apt-get install python3-pymongo mongodb mongodb-dev
 ```
+TMUX
+```
+sudo apt-get install tmux
+```
+
 
 # Preparing your workspace
 First, you will create a catkin workspace for the orion packages. It is suggested you do this from your home directory:
@@ -40,17 +45,20 @@ git clone git@github.com:ori-orion/orion_tdp.git
 git clone git@github.com:ori-orion/orion_hsrb_manual.git
 git clone git@github.com:ori-orion/orion_recognition.git
 git clone git@github.com:ori-orion/orion_task_level_planning.git
-git clone git@github.com:ori-orion/hsrb_samples.git
 git clone git@github.com:ori-orion/orion_actions.git
 git clone git@github.com:ori-orion/openni2_camera.git
 git clone git@github.com:ori-orion/rgbd_launch.git
 git clone git@github.com:ori-orion/gpd.git
-git clone git@github.com:ori-orion/strands_navigation.git
 git clone git@github.com:ori-orion/strands_executive.git
 git clone git@github.com:ori-orion/orion_apps.git
 git clone git@github.com:ori-orion/orion_docker.git
 git clone git@github.com:ori-orion/orion-documentation.git
 ```
+
+Note the following have been omitted:
+* ori-orion/strands_navigation
+* ori-orion/hsrb_samples
+
 
 Install software dependencies of the source packages by using rosdep from the `orion_ws` base directory:
 ```
