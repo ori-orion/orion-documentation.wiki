@@ -14,7 +14,10 @@ TMUX
 ```
 sudo apt-get install tmux
 ```
-
+openni2 (review this when openni2_camera is fixed)
+```
+sudo apt-get install openni2-utils
+```
 
 # Preparing your workspace
 First, you will create a catkin workspace for the orion packages. It is suggested you do this from your home directory:
