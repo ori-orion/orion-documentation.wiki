@@ -14,7 +14,7 @@ TMUX
 ```
 sudo apt-get install tmux
 ```
-openni2 (review this when openni2_camera is fixed)
+openni2 (review this when the [openni2_camera issue](https://github.com/ori-orion/openni2_camera/issues/1#issue-993405704) is fixed)
 ```
 sudo apt-get install openni2-utils
 ```
