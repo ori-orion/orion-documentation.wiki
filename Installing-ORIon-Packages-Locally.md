@@ -2,7 +2,7 @@
 
 This will allow you to run the ori-orion code on your computer.
 
-# Prerequisistes
+# Prerequisites
 This guide assumes you have completed the instructions here: [Installing HSR Packages Locally](Installing-HSR-Packages-Locally).
 
 Other software dependencies
