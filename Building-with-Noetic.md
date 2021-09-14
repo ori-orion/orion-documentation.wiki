@@ -25,6 +25,12 @@ catkin build strands_navigation
 sudo apt-get install ros-noetic-moveit-visual-tools
 ```
 
+## Rosparam Shortcuts
+```
+sudo apt-get install ros-noetic-rosparam-shortcuts
+```
+
+
 # Getting started with tmux
 
 The first thing to note is that tmux uses shortcuts. Press CTRL+b, release and then press the shortcut key. For instance, to go to a new page, do [CTRL+b] and then press n. 
