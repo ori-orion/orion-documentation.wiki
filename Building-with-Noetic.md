@@ -1,4 +1,6 @@
-# Note, this is in development and not yet ready for use!!!
+## Note, this is in development and not yet ready for use!!!
+
+## Please follow https://github.com/ori-orion/orion-documentation/wiki/Installing-ORIon-Packages-Locally first. (There are a couple of duplicates here! MongoDB being one example.)
 
 # Packages that need building in isolation:
 
@@ -15,4 +17,34 @@ catkin build mongodb_store
 cd ~/orion_ws/src
 git clone https://github.com/strands-project/strands_apps.git
 catkin build strands_navigation
+```
+
+# Getting started with tmux
+
+The first thing to note is that tmux uses shortcuts. Press CTRL+b, release and then press the shortcut key. For instance, to go to a new page, do [CTRL+b] and then press n. 
+
+tmux is a terminal multiplexer which allows you to have multiple terminals in one screen where they're arranged quite nicely.
+
+## A slightly longer list of shortcuts:
+
+```
+    CTRL+b c  Create window
+    CTRL+b w  List windows
+    CTRL+b n  Next window
+    CTRL+b p  Previous window
+    CTRL+b f  Find window
+    CTRL+b ,  Name window
+    CTRL+b &  Kill window
+    
+    CTRL+b %  Vertical split
+    CTRL+b "  Horizontal split
+
+    CTRL+b o  Swap panes
+    CTRL+b q  Show pane numbers
+    CTRL+b x  kill pane
+    CTRL+b +  Break pane into window
+    CTRL+b -  Restore pane from window
+    CTRL+b    [Space] - Toggle between layouts.
+
+See https://gist.github.com/MohamedAlaa/2961058 for the full cheat sheet.
 ```
