@@ -19,6 +19,12 @@ git clone https://github.com/strands-project/strands_apps.git
 catkin build strands_navigation
 ```
 
+## moveit visual tools
+
+```
+sudo apt-get install ros-noetic-moveit-visual-tools
+```
+
 # Getting started with tmux
 
 The first thing to note is that tmux uses shortcuts. Press CTRL+b, release and then press the shortcut key. For instance, to go to a new page, do [CTRL+b] and then press n. 
