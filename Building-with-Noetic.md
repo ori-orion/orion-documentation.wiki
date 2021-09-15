@@ -60,6 +60,8 @@ src/caffe/layers/window_data_layer.cpp:293:42: error: ‘CV_LOAD_IMAGE_COLOR’ 
       |                                          ^~~~~~~~~~~~~~~~~~~
 ```
 Referencing https://stackoverflow.com/questions/24439548/opencv-tutorial-load-and-display-an-image-codeblocks-fedora20, we want to change CV_LOAD_IMAGE_COLOR in the file and line indicated to cv::IMREAD_COLOR.
+This error also applies within src/caffe/util/io.cpp. 
+In lines 77 and 182, change `CV_LOAD_IMAGE_COLOR` to `cv::IMREAD_COLOR` and in lines 78 and 183 change `CV_LOAD_IMAGE_COLOR` to `cv::IMREAD_GRAYSCALE`.
 
 # Getting started with tmux
 
