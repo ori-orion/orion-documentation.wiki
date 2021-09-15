@@ -132,6 +132,27 @@ PYTHON_INCLUDE := /usr/include/python3.5m \
                 /usr/lib/python3.5/dist-packages/numpy/core/include
 ```
 This made no difference to the build errors I recieved but I thought it worth a shot.
+N.B. ^^^ bug is not yet fixed.
+
+---
+
+We now need to install gpg.
+``` 
+git clone https://github.com/atenpas/gpg.git
+cd gpg
+mkdir build && cd build
+cmake ..
+make
+```
+This produces the following error:
+```
+In file included from /home/matthewmunks/orion_ws/src/gpg/src/gpg/local_frame.cpp:1:
+/home/matthewmunks/orion_ws/src/gpg/include/gpg/local_frame.h:39:10: fatal error: pcl/visualization/pcl_visualizer.h: No such file or directory
+   39 | #include <pcl/visualization/pcl_visualizer.h>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
+(Today has not been my day!)
+
 
 # Getting started with tmux
 
