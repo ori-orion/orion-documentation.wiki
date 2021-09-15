@@ -63,6 +63,17 @@ Referencing https://stackoverflow.com/questions/24439548/opencv-tutorial-load-an
 This error also applies within src/caffe/util/io.cpp. 
 In lines 77 and 182, change `CV_LOAD_IMAGE_COLOR` to `cv::IMREAD_COLOR` and in lines 78 and 183 change `CV_LOAD_IMAGE_COLOR` to `cv::IMREAD_GRAYSCALE`.
 
+This produces the error
+```
+CXX examples/cpp_classification/classification.cpp
+AR -o .build_release/lib/libcaffe.a
+LD -o .build_release/lib/libcaffe.so.1.0.0
+/usr/bin/ld: cannot find -lcblas
+/usr/bin/ld: cannot find -latlas
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:583: .build_release/lib/libcaffe.so.1.0.0] Error 1
+```
+
 # Getting started with tmux
 
 The first thing to note is that tmux uses shortcuts. Press CTRL+b, release and then press the shortcut key. For instance, to go to a new page, do [CTRL+b] and then press n. 
