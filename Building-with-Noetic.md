@@ -123,6 +123,8 @@ Now `make -j4` produces
 ```
 (several times over). I think this is a python2/3 issue. https://stackoverflow.com/questions/25188861/libboost-python3-so-1-56-0-undefined-symbol-pyclass-type might help solve this but I'm currently not sure.
 
+I've found the phrase `/usr/lib/x86_64-linux-gnu/libboost_python38.so.1.71.0` within build/CmakeCache.txt but I think that's a computer generated file, and therefore a symptom rather than a cause. (Changing it to `/usr/lib/x86_64-linux-gnu/libboost_python2.so.1.71.0` caused more errors and the error above stayed as `...libboost_python38...`.)
+
 
 # Getting started with tmux
 
