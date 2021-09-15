@@ -42,6 +42,18 @@ mkdir build
 cd build
 cmake -DCPU_ONLY=ON ..
 ```
+This has generated 
+```
+ImportError: No module named numpy
+-- Could NOT find NumPy (missing: NUMPY_INCLUDE_DIR NUMPY_VERSION) (Required is at least version "1.7.1")
+``` 
+and
+```
+CMake Error at CMakeLists.txt:107 (add_dependencies):
+  The dependency target "pycaffe" of target "pytest" does not exist.
+```
+. :(
+
 I then carried out the changes to Make.config laid out in https://gist.github.com/nikitametha/c54e1abecff7ab53896270509da80215.
 Then `make -j4` produces the following set of errors:
 
