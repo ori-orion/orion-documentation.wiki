@@ -35,6 +35,22 @@ sudo apt-get install ros-noetic-rosparam-shortcuts
 
 I first followed https://github.com/ori-orion/orion-documentation/wiki/Manipulation-Setup, and then carried out the changes to Make.config laid out in https://gist.github.com/nikitametha/c54e1abecff7ab53896270509da80215.
 
+This produced the following error:
+```
+CXX src/caffe/layers/cudnn_conv_layer.cpp
+src/caffe/layers/window_data_layer.cpp:2:10: fatal error: opencv2/highgui/highgui_c.h: No such file or directory
+    2 | #include <opencv2/highgui/highgui_c.h>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
+
+This can be solved by changing line ~97 in Caffe/Makefile.config from
+```
+INCLUDE_DIRS := $(PYTHON_INCLUDE) /usr/local/include	/usr/include/hdf5/serial
+``` 
+to
+```
+INCLUDE_DIRS := $(PYTHON_INCLUDE) /usr/local/include	/usr/include/hdf5/serial	/usr/include/opencv4
+```
 
 # Getting started with tmux
 
