@@ -32,6 +32,7 @@ sudo apt-get install ros-noetic-rosparam-shortcuts
 
 
 # Getting gpd working. (Steps taken; this is not working yet!)
+This is done with reference to https://github.com/ori-orion/orion-documentation/wiki/Manipulation-Setup. 
 
 ---
 I cloned caffe from https://github.com/BVLC/caffe.git and then,
