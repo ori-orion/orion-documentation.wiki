@@ -85,6 +85,12 @@ LD -o .build_release/lib/libcaffe.so.1.0.0
 collect2: error: ld returned 1 exit status
 make: *** [Makefile:583: .build_release/lib/libcaffe.so.1.0.0] Error 1
 ```
+To solve this, do
+```
+sudo apt-get install libatlas-base-dev
+```
+It should then compile.
+
 
 # Getting started with tmux
 
