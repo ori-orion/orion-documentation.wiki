@@ -125,6 +125,13 @@ Now `make -j4` produces
 
 I've found the phrase `/usr/lib/x86_64-linux-gnu/libboost_python38.so.1.71.0` within build/CmakeCache.txt but I think that's a computer generated file, and therefore a symptom rather than a cause. (Changing it to `/usr/lib/x86_64-linux-gnu/libboost_python2.so.1.71.0` caused more errors and the error above stayed as `...libboost_python38...`.)
 
+There is a tag to change to python3 within caffe/Makefile.config (line ~80), you can uncomment the
+```
+PYTHON_LIBRARIES := boost_python3 python3.5m
+PYTHON_INCLUDE := /usr/include/python3.5m \
+                /usr/lib/python3.5/dist-packages/numpy/core/include
+```
+This made no difference to the build errors I recieved but I thought it worth a shot.
 
 # Getting started with tmux
 
