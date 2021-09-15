@@ -31,6 +31,11 @@ sudo apt-get install ros-noetic-rosparam-shortcuts
 ```
 
 
+# Getting gpd working. (Steps taken; this is not working yet!)
+
+I first followed https://github.com/ori-orion/orion-documentation/wiki/Manipulation-Setup, and then carried out the changes to Make.config laid out in https://gist.github.com/nikitametha/c54e1abecff7ab53896270509da80215.
+
+
 # Getting started with tmux
 
 The first thing to note is that tmux uses shortcuts. Press CTRL+b, release and then press the shortcut key. For instance, to go to a new page, do [CTRL+b] and then press n. 
