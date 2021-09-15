@@ -52,6 +52,15 @@ to
 INCLUDE_DIRS := $(PYTHON_INCLUDE) /usr/local/include	/usr/include/hdf5/serial	/usr/include/opencv4
 ```
 
+This then produced the error 
+```
+src/caffe/layers/window_data_layer.cpp: In member function ‘virtual void caffe::WindowDataLayer<Dtype>::load_batch(caffe::Batch<Dtype>*)’:
+src/caffe/layers/window_data_layer.cpp:293:42: error: ‘CV_LOAD_IMAGE_COLOR’ was not declared in this scope
+  293 |         cv_img = cv::imread(image.first, CV_LOAD_IMAGE_COLOR);
+      |                                          ^~~~~~~~~~~~~~~~~~~
+```
+Referencing https://stackoverflow.com/questions/24439548/opencv-tutorial-load-and-display-an-image-codeblocks-fedora20, we want to change CV_LOAD_IMAGE_COLOR in the file and line indicated to cv::IMREAD_COLOR.
+
 # Getting started with tmux
 
 The first thing to note is that tmux uses shortcuts. Press CTRL+b, release and then press the shortcut key. For instance, to go to a new page, do [CTRL+b] and then press n. 
