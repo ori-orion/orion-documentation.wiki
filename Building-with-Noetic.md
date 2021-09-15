@@ -121,9 +121,7 @@ Now `make -j4` produces
 /usr/bin/ld: /usr/lib/x86_64-linux-gnu/libboost_python38.so.1.71.0: undefined reference to `PyUnicode_FromStringAndSize'
 /usr/bin/ld: /usr/lib/x86_64-linux-gnu/libboost_python38.so.1.71.0: undefined reference to `_PyTraceMalloc_NewReference'
 ```
-(several times over). I think this is a python2/3 issue.
-
-It should then compile.
+(several times over). I think this is a python2/3 issue. https://stackoverflow.com/questions/25188861/libboost-python3-so-1-56-0-undefined-symbol-pyclass-type might help solve this but I'm currently not sure.
 
 
 # Getting started with tmux
