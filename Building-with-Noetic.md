@@ -52,7 +52,7 @@ and
 CMake Error at CMakeLists.txt:107 (add_dependencies):
   The dependency target "pycaffe" of target "pytest" does not exist.
 ```
-. :(
+To fix this, run `sudo apt-get install python-numpy`. (I already had numpy installed but doing this worked so I'm going to roll with it.)
 
 I then carried out the changes to Make.config laid out in https://gist.github.com/nikitametha/c54e1abecff7ab53896270509da80215.
 Then `make -j4` produces the following set of errors:
