@@ -132,11 +132,12 @@ PYTHON_INCLUDE := /usr/include/python3.5m \
                 /usr/lib/python3.5/dist-packages/numpy/core/include
 ```
 This made no difference to the build errors I recieved but I thought it worth a shot.
-N.B. ^^^ bug is not yet fixed.
+
+### N.B. ^^^ bug is not yet fixed.
 
 ---
 
-We now need to install gpg.
+## We now need to install gpg.
 ``` 
 git clone https://github.com/atenpas/gpg.git
 cd gpg
