@@ -34,6 +34,7 @@ sudo apt-get install ros-noetic-rosparam-shortcuts
 # Getting gpd working. (Steps taken; this is not working yet!)
 
 I first followed https://github.com/ori-orion/orion-documentation/wiki/Manipulation-Setup, and then carried out the changes to Make.config laid out in https://gist.github.com/nikitametha/c54e1abecff7ab53896270509da80215.
+
 ---
 For clarity, I cloned caffe from https://github.com/BVLC/caffe.git and then,
 ```
@@ -43,6 +44,7 @@ cd build
 cmake -DCPU_ONLY=ON ..
 ```
 Then `make -j4` produces the following set of errors:
+
 ---
 
 This produced the following error:
