@@ -223,6 +223,13 @@ make: *** [Makefile:130: all] Error 2
 ```
 This can be remedied by adding `#include <boost/thread/thread.hpp>` to the include paths of gpg/include/gpg/plot.h`.
 
+This produces the following error:
+```
+[ 89%] Building CXX object CMakeFiles/gpg_grasp_candidates_generator.dir/src/gpg/candidates_generator.cpp.o
+make[2]: *** No rule to make target '/usr/lib/x86_64-linux-gnu/libpcl_surface.so', needed by 'libgrasp_candidates_generator.so'. Stop.
+make[1]: *** [CMakeFiles/Makefile2:402: CMakeFiles/gpg_grasp_candidates_generator.dir/all] Error 2
+make: *** [Makefile:130: all] Error 2
+```
 
 # Downloading openni2_camera
 
