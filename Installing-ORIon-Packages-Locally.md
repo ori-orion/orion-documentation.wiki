@@ -19,6 +19,11 @@ openni2 library required by openni2-camera package
 sudo apt-get install openni2-utils
 ```
 
+Other packages (that are slightly harder to install). I'm not sure 
+
+Caffe
+gpg    https://github.com/atenpas/gpg.git
+
 # Preparing your workspace
 First, you will create a catkin workspace for the orion packages. It is suggested you do this from your home directory:
 ```
