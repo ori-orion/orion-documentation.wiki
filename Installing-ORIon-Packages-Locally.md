@@ -21,7 +21,7 @@ sudo apt-get install openni2-utils
 
 ## Other packages (that are slightly harder to install). I'm not sure if there's a neater way of downloading these, but this is what I've got at present.
 
-Caffe-https://github.com/BVLC/caffe.git (It might be worth making a private version of this one. It's a real pain)
+Caffe-https://github.com/BVLC/caffe.git (It might be worth making a private version of this one. It's a real pain to get running and I've not even managed to make it work yet.)
 
 pcl-`sudo apt install libpcl-dev` (This doesn't seem to come with the visualisation folder which is creating a bug within gpg.)
 
