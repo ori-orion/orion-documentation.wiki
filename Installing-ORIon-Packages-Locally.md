@@ -19,10 +19,13 @@ openni2 library required by openni2-camera package
 sudo apt-get install openni2-utils
 ```
 
-Other packages (that are slightly harder to install). I'm not sure 
+## Other packages (that are slightly harder to install). I'm not sure if there's a neater way of downloading these, but this is what I've got at present.
 
-Caffe
-gpg    https://github.com/atenpas/gpg.git
+Caffe-https://github.com/BVLC/caffe.git (It might be worth making a private version of this one. It's a real pain)
+
+pcl-`sudo apt install libpcl-dev` (This doesn't seem to come with the visualisation folder which is creating a bug within gpg.)
+
+gpg-https://github.com/atenpas/gpg.git (There's a pcl/visualisation error upon the download of this)
 
 # Preparing your workspace
 First, you will create a catkin workspace for the orion packages. It is suggested you do this from your home directory:
