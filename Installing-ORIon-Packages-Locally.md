@@ -19,6 +19,29 @@ openni2 library required by openni2-camera package
 sudo apt-get install openni2-utils
 ```
 
+## Caffe
+Caffe is a dependency of gpd. Ori-orion has its own version with a few fixes to meet more modern dependencies (eg OpenCV)
+
+* Install dependencies via apt
+  * need to allow from source: use `software-properties-gtk` and tick 'source code'
+  * `sudo apt build-dep caffe-cpu `
+* install atlas
+	*  `sudo apt install libatlas-base-dev`
+* make caffe and install it into the standard `/usr/` directory so catkin can find it when building gdp
+  * from orion_ws directory, run
+```
+git clone git@github.com:ori-orion/caffe.git
+cd caffe
+mkdir build
+cd build
+cmake -DCPU_ONLY=ON -DCMAKE_INSTALL_PREFIX=/usr ..
+make -j4
+sudo make install
+
+```
+
+Ricardo Note: gpd package still fails, GENERATOR_LIB cannot be found.
+
 ## Other packages (that are slightly harder to install). I'm not sure if there's a neater way of downloading these, but this is what I've got at present.
 
 Caffe-https://github.com/BVLC/caffe.git (It might be worth making a private version of this one. It's a real pain to get running and I've not even managed to make it work yet.)
