@@ -152,7 +152,7 @@ In file included from /home/matthewmunks/orion_ws/src/gpg/src/gpg/local_frame.cp
    39 | #include <pcl/visualization/pcl_visualizer.h>
       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ```
-(Today has not been my day!)
+The strange thing is that all of the pcl directories seem to exist **except** visualization (in my file system anyway).
 
 # Downloading openni2_camera
 
