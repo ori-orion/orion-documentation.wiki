@@ -205,6 +205,25 @@ upon running `make` from `gpg/build`.
 
 To fix this, add `#include <boost/lexical_cast.hpp>` to the include statements of `gpg/include/gpg/local_frame.h`. This gets you past 3% of the build but you now get a whole host of errors at 53% (again, these are code errors).
 
+These errors are overcome by adding 
+```
+#include <set>
+#include <boost/lexical_cast.hpp>
+```
+to the include statements of gpg/include/gpg/cloud_camera.h. This gets you to 60% completion:
+```
+[ 60%] Building CXX object CMakeFiles/gpg_plot.dir/src/gpg/plot.cpp.o
+/home/matthewmunks/orion_ws/src/gpg/src/gpg/plot.cpp: In member function ‘void Plot::runViewer(boost::shared_ptr<pcl::visualization::PCLVisualizer>&) const’:
+/home/matthewmunks/orion_ws/src/gpg/src/gpg/plot.cpp:453:12: error: ‘boost::this_thread’ has not been declared
+  453 |     boost::this_thread::sleep(boost::posix_time::microseconds(100000));
+      |            ^~~~~~~~~~~
+make[2]: *** [CMakeFiles/gpg_plot.dir/build.make:63: CMakeFiles/gpg_plot.dir/src/gpg/plot.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:311: CMakeFiles/gpg_plot.dir/all] Error 2
+make: *** [Makefile:130: all] Error 2
+```
+This can be remedied by adding `#include <boost/thread/thread.hpp>` to the include paths of gpg/include/gpg/plot.h`.
+
+
 # Downloading openni2_camera
 
 The location of openni2 has been hardcoded into the system. This produces a bug. To fix this (assuming you've installed openni2 using `sudo apt-get install openni2-utils`), you need to go into `openni2_camera/openni2_camera/Findopenni2.cmake` and change the hint for find_path from `/home/markfinean/Installs/OpenNI2/Include` to `/usr/include/openni2`. The hint for find_library is redundant and can be removed.
