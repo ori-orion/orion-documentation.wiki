@@ -147,10 +147,16 @@ make
 ```
 This produces the following error:
 ```
+[  3%] Building CXX object CMakeFiles/gpg_local_frame.dir/src/gpg/local_frame.cpp.o
 In file included from /home/matthewmunks/orion_ws/src/gpg/src/gpg/local_frame.cpp:1:
 /home/matthewmunks/orion_ws/src/gpg/include/gpg/local_frame.h:39:10: fatal error: pcl/visualization/pcl_visualizer.h: No such file or directory
    39 | #include <pcl/visualization/pcl_visualizer.h>
       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+make[2]: *** [CMakeFiles/gpg_local_frame.dir/build.make:63: CMakeFiles/gpg_local_frame.dir/src/gpg/local_frame.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:365: CMakeFiles/gpg_local_frame.dir/all] Error 2
+make: *** [Makefile:130: all] Error 2
+
 ```
 The strange thing is that all of the pcl directories seem to exist **except** visualization (in my file system anyway).
 
