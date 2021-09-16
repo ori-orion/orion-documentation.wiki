@@ -162,6 +162,41 @@ sudo apt install libpcl-vis
 ```
 May need to build from source.
 
+## Instructions on how to build pcl from source:
+
+```
+git clone https://github.com/PointCloudLibrary/pcl.git
+cd pcl
+mkdir build && cd build
+cmake ..
+make -j2
+sudo make -j2 install
+```
+
+Note that `make -j2` takes a while to complete.
+
+This gets rid of the visualisation error above. However, you now get...
+```
+[  3%] Building CXX object CMakeFiles/gpg_local_frame.dir/src/gpg/local_frame.cpp.o
+/home/matthewmunks/orion_ws/src/gpg/src/gpg/local_frame.cpp: In member function ‘void LocalFrame::plotAxes(void*, int) const’:
+/home/matthewmunks/orion_ws/src/gpg/src/gpg/local_frame.cpp:58:78: error: ‘lexical_cast’ is not a member of ‘boost’
+   58 |   viewer->addLine<pcl::PointXYZ>(p, q, 0, 0, 255, "curvature_axis_" + boost::lexical_cast<std::string>(id));
+      |                                                                              ^~~~~~~~~~~~
+/home/matthewmunks/orion_ws/src/gpg/src/gpg/local_frame.cpp:58:102: error: expected primary-expression before ‘>’ token
+   58 |   viewer->addLine<pcl::PointXYZ>(p, q, 0, 0, 255, "curvature_axis_" + boost::lexical_cast<std::string>(id));
+      |                                                                                                      ^
+/home/matthewmunks/orion_ws/src/gpg/src/gpg/local_frame.cpp:59:75: error: ‘lexical_cast’ is not a member of ‘boost’
+   59 |   viewer->addLine<pcl::PointXYZ>(p, r, 255, 0, 0, "normal_axis_" + boost::lexical_cast<std::string>(id));
+      |                                                                           ^~~~~~~~~~~~
+/home/matthewmunks/orion_ws/src/gpg/src/gpg/local_frame.cpp:59:99: error: expected primary-expression before ‘>’ token
+   59 |   viewer->addLine<pcl::PointXYZ>(p, r, 255, 0, 0, "normal_axis_" + boost::lexical_cast<std::string>(id));
+      |                                                                                                   ^
+make[2]: *** [CMakeFiles/gpg_local_frame.dir/build.make:63: CMakeFiles/gpg_local_frame.dir/src/gpg/local_frame.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:365: CMakeFiles/gpg_local_frame.dir/all] Error 2
+make: *** [Makefile:130: all] Error 2
+```
+upon running `make` from `gpg/build`.
+
 # Downloading openni2_camera
 
 The location of openni2 has been hardcoded into the system. This produces a bug. To fix this (assuming you've installed openni2 using `sudo apt-get install openni2-utils`), you need to go into `openni2_camera/openni2_camera/Findopenni2.cmake` and change the hint for find_path from `/home/markfinean/Installs/OpenNI2/Include` to `/usr/include/openni2`. The hint for find_library is redundant and can be removed.
