@@ -203,6 +203,8 @@ make: *** [Makefile:130: all] Error 2
 ```
 upon running `make` from `gpg/build`.
 
+To fix this, add `#include <boost/lexical_cast.hpp>` to the include statements of `gpg/include/gpg/local_frame.h`. This gets you past 3% of the build but you now get a whole host of errors at 53% (again, these are code errors).
+
 # Downloading openni2_camera
 
 The location of openni2 has been hardcoded into the system. This produces a bug. To fix this (assuming you've installed openni2 using `sudo apt-get install openni2-utils`), you need to go into `openni2_camera/openni2_camera/Findopenni2.cmake` and change the hint for find_path from `/home/markfinean/Installs/OpenNI2/Include` to `/usr/include/openni2`. The hint for find_library is redundant and can be removed.
