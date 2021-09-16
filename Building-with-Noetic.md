@@ -154,6 +154,14 @@ In file included from /home/matthewmunks/orion_ws/src/gpg/src/gpg/local_frame.cp
 ```
 The strange thing is that all of the pcl directories seem to exist **except** visualization (in my file system anyway).
 
+UPDATE: `sudo apt install libpcl-dev` is the command to install the pcl libraries but that doesn't seem to come with the visualisation kit. https://packages.ubuntu.com/hirsute/libpcl-visualization1.11 exists but I can't seem to download it using any of 
+```
+sudo apt install libpcl-visualization1.11
+sudo apt install libpcl-visualization
+sudo apt install libpcl-vis
+```
+May need to build from source.
+
 # Downloading openni2_camera
 
 The location of openni2 has been hardcoded into the system. This produces a bug. To fix this (assuming you've installed openni2 using `sudo apt-get install openni2-utils`), you need to go into `openni2_camera/openni2_camera/Findopenni2.cmake` and change the hint for find_path from `/home/markfinean/Installs/OpenNI2/Include` to `/usr/include/openni2`. The hint for find_library is redundant and can be removed.
