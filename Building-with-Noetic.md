@@ -156,9 +156,9 @@ In file included from /home/matthewmunks/orion_ws/src/gpg/src/gpg/local_frame.cp
 
 # Downloading openni2_camera
 
-The location of openni2 has been hardcoded into the system. This produces a bug. To fix this (assuming you've installed openni2 using `sudo apt-get install openni2-utils`), you need to go into openni2_camera/openni2_camera/Findopenni2.cmake and change the hint for find_path from `/home/markfinean/Installs/OpenNI2/Include` to `/usr/include/openni2`. The hint for find_library is redundant and can be removed.
+The location of openni2 has been hardcoded into the system. This produces a bug. To fix this (assuming you've installed openni2 using `sudo apt-get install openni2-utils`), you need to go into `openni2_camera/openni2_camera/Findopenni2.cmake` and change the hint for find_path from `/home/markfinean/Installs/OpenNI2/Include` to `/usr/include/openni2`. The hint for find_library is redundant and can be removed.
 
-N.B. openni2_camera/Findopenni2.cmake and openni2_camera/openni2_camera/Findopenni2.cmake both exist. You want to edit the latter. The former appears to be redundant.
+N.B. `openni2_camera/Findopenni2.cmake` and `openni2_camera/openni2_camera/Findopenni2.cmake` both exist. You want to edit the latter. The former appears to be redundant.
 
 # Getting started with tmux
 
