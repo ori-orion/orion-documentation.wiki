@@ -37,7 +37,6 @@ cd build
 cmake -DCPU_ONLY=ON -DCMAKE_INSTALL_PREFIX=/usr ..
 make -j4
 sudo make install
-
 ```
 
 Ricardo Note: gpd package still fails, GENERATOR_LIB cannot be found.
