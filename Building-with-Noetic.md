@@ -41,6 +41,12 @@ sudo apt install ros-noetic-smach-ros
 sudo apt install ros-noetic-move-base-msgs
 ```
 
+## ros pcl
+```
+sudo apt install ros-noetic-pcl-conversions
+sudo apt install ros-noetic-pcl-ros
+```
+
 
 
 # Getting gpd working. (Steps taken; this is not working yet!)
