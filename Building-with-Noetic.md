@@ -30,6 +30,13 @@ sudo apt-get install ros-noetic-moveit-visual-tools
 sudo apt-get install ros-noetic-rosparam-shortcuts
 ```
 
+## smach
+```
+sudo apt install ros-noetic-smach
+sudo apt install ros-noetic-smach-ros
+```
+
+
 
 # Getting gpd working. (Steps taken; this is not working yet!)
 This is done with reference to https://github.com/ori-orion/orion-documentation/wiki/Manipulation-Setup. 
