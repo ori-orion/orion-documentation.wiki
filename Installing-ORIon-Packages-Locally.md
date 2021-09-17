@@ -53,13 +53,17 @@ make
 sudo make install
 ```
 
+## strands_apps
+strands_apps is a dependency of emergency_behaviours.
+From orion_ws/src/
+```
+git clone git@github.com:strands-project/strands_apps.git
+```
+Then build with the rest of the orion_ws,
+
 ## Other packages (that are slightly harder to install). I'm not sure if there's a neater way of downloading these, but this is what I've got at present.
 
-Caffe-https://github.com/BVLC/caffe.git (It might be worth making a private version of this one. It's a real pain to get running and I've not even managed to make it work yet.)
-
 pcl-`sudo apt install libpcl-dev` (This doesn't seem to come with the visualisation folder which is creating a bug within gpg.)
-
-gpg-https://github.com/atenpas/gpg.git (There's a pcl/visualisation error upon the download of this)
 
 # Preparing your workspace
 First, you will create a catkin workspace for the orion packages. It is suggested you do this from your home directory:
