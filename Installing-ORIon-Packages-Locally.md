@@ -39,7 +39,19 @@ make -j4
 sudo make install
 ```
 
-Ricardo Note: gpd package still fails, GENERATOR_LIB cannot be found.
+Note: caffe installs a symlink to the actual library. If this symlink breaks, you can recreate it by making caffe and installing it again.
+
+## gpg
+gpg is another dependency of gpd. Clone, build, and install the custom ori-orion version.
+```
+cd orion_ws/src
+git clone git@github.com:ori-orion/gpg.git
+cd gpg
+mkdir build && cd build
+cmake ..
+make
+sudo make install
+```
 
 ## Other packages (that are slightly harder to install). I'm not sure if there's a neater way of downloading these, but this is what I've got at present.
 
