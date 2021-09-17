@@ -36,6 +36,11 @@ sudo apt install ros-noetic-smach
 sudo apt install ros-noetic-smach-ros
 ```
 
+## move base msgs
+```
+sudo apt install ros-noetic-move-base-msgs
+```
+
 
 
 # Getting gpd working. (Steps taken; this is not working yet!)
