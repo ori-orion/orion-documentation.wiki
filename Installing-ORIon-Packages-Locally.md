@@ -42,7 +42,14 @@ sudo make install
 Note: caffe installs a symlink to the actual library. If this symlink breaks, you can recreate it by making caffe and installing it again.
 
 ## gpg
-gpg is another dependency of gpd. Clone, build, and install the custom ori-orion version.
+gpg is another dependency of gpd.
+
+First, install the ROS pcl-conversions package:
+```
+sudo apt install ros-noetic-pcl-conversions
+```
+
+Second: clone, build, and install the custom ori-orion version.
 ```
 cd orion_ws/src
 git clone git@github.com:ori-orion/gpg.git
