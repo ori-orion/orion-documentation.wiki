@@ -186,7 +186,9 @@ sudo apt install libpcl-vis
 ```
 May need to build from source.
 
-## Instructions on how to build pcl from source:
+## Instructions on how to build pcl from source: 
+
+ - I think this may be the cause of a bug further down the line. Use `sudo apt-get install pcl-tools` instead.
 
 ```
 git clone https://github.com/PointCloudLibrary/pcl.git
