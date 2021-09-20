@@ -49,7 +49,10 @@ First, install the ROS pcl-conversions package:
 sudo apt install ros-noetic-pcl-conversions
 ```
 
-Second: clone, build, and install the custom ori-orion version.
+Then, install the pcl-dev library:
+```sudo apt install libpcl-dev```
+
+Finally: clone, build, and install the custom ori-orion version.
 ```
 cd orion_ws/src
 git clone git@github.com:ori-orion/gpg.git
