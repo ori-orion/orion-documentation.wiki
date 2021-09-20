@@ -50,7 +50,9 @@ sudo apt install ros-noetic-pcl-conversions
 ```
 
 Then, install the pcl-dev library:
-```sudo apt install libpcl-dev```
+```
+sudo apt install libpcl-dev
+```
 
 Finally: clone, build, and install the custom ori-orion version.
 ```
