@@ -47,6 +47,31 @@ sudo apt install ros-noetic-pcl-conversions
 sudo apt install ros-noetic-pcl-ros
 ```
 
+Note: For anyone using the anymal system, you will have an additional couple of sources for apt. This allows for a different (and incorrect) download of pcl. If you are using the anymal system, you will want to do `sudo apt-get install libpcl-dev=1.10.0+dfsg-5ubuntu1` before you do the above commands. If you get an error here, you may need to temporarily remove the anymal source from apt.
+
+## numpy
+```
+sudo apt-get install python-numpy
+```
+
+## libatlas
+```
+sudo apt-get install libatlas-base-dev
+```
+
+# Installing gpd
+
+``` 
+git clone https://github.com/ori-orion/gpd.git
+cd gpg
+mkdir build && cd build
+cmake ..
+make
+sudo make install
+```
+
+# Installing gpd
+
 
 
 # Getting gpd working. (Steps taken; this is not working yet!)
