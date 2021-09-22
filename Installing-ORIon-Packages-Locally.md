@@ -18,6 +18,12 @@ openni2 library required by openni2-camera package
 ```
 sudo apt-get install openni2-utils
 ```
+Speech Recognition dependencies
+```
+pip install nltk
+pip install SpeechRecognition
+pip install python-Levenshtein
+```
 
 ## Caffe
 Caffe is a dependency of gpd. Ori-orion has its own version with a few fixes to meet more modern dependencies (eg OpenCV)
