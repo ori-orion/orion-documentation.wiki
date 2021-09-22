@@ -70,8 +70,6 @@ make
 sudo make install
 ```
 
-# Installing gpd
-
 
 
 # Getting gpd working. (Steps taken; this is not working yet!)
