@@ -33,6 +33,11 @@ pip install shapely
 pip install ontospy
 ```
 
+Manipulation dependencies.
+```
+pip install imutils
+```
+
 
 ## Caffe
 Caffe is a dependency of gpd. Ori-orion has its own version with a few fixes to meet more modern dependencies (eg OpenCV)
