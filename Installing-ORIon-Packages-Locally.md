@@ -27,6 +27,12 @@ sudo apt install portaudio19-dev python3-pyaudio
 pip install logmmse
 ```
 
+Semantic mapping dependencies
+```
+pip install shapely
+```
+
+
 ## Caffe
 Caffe is a dependency of gpd. Ori-orion has its own version with a few fixes to meet more modern dependencies (eg OpenCV)
 
