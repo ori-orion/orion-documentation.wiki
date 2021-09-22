@@ -30,6 +30,7 @@ pip install logmmse
 Semantic mapping dependencies
 ```
 pip install shapely
+pip install ontospy
 ```
 
 
