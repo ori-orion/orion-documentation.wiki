@@ -70,9 +70,13 @@ make
 sudo make install
 ```
 
+# nltk (for natural language processing)
+```
+pip install nltk
+```
 
-
-# Getting gpd working. (Steps taken; this is not working yet!)
+# Debugging log. (Might be useful for someone!)
+## Getting gpd working. (Steps taken; this is not working yet!)
 This is done with reference to https://github.com/ori-orion/orion-documentation/wiki/Manipulation-Setup. 
 
 ---
@@ -174,11 +178,9 @@ PYTHON_INCLUDE := /usr/include/python3.5m \
 ```
 This made no difference to the build errors I recieved but I thought it worth a shot.
 
-### N.B. ^^^ bug is not yet fixed.
-
 ---
 
-## We now need to install gpg.
+### We now need to install gpg.
 ``` 
 git clone https://github.com/atenpas/gpg.git
 cd gpg
@@ -209,7 +211,7 @@ sudo apt install libpcl-vis
 ```
 May need to build from source.
 
-## Instructions on how to build pcl from source: 
+### Instructions on how to build pcl from source: 
 
  - I think this may be the cause of a bug further down the line. Use `sudo apt-get install pcl-tools` instead.
 
