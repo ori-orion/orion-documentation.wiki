@@ -166,9 +166,23 @@ If you dont have python3-catkin-tooks installed yet, you can do by running:
 ```
 sudo apt install python3-catkin-tools python3-osrf-pycommon
 ```
+# Setup your environment
+```
+rosparam set mongodb_port 62345
+rosparam set mongodb_host bob # note that if using multiple machines, 'localhost' is no good
+
+rosrun mongodb_store mongodb_server.py
+```
 
 # Running
-TODO - check that this is the correct thing to run
+First you want to run 
+```
+roslaunch hsrb_gazebo_launch hsrb_megaweb2015_world.launch 
+```
+to start the simulation.
+
+Then run 
 ```
 rosrun orion_hsr_bringup open_day_start.tmux
 ```
+This will start the tmux (terminal multiplexer).
