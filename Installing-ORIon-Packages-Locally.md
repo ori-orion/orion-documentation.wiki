@@ -110,6 +110,8 @@ mkdir src
 ```
 # Downloading the packages
 TODO - replace with script to automate
+
+Note that `tmc_darknet`, `hsrb_tk1_tutorials`, `tmc_darknet_ros`, `orion_object_recognition` and `moveit_grasps` are denoted as [Depreciated] in the repository.
 ```
 git clone git@github.com:ori-orion/orion_hsr.git
 git clone git@github.com:ori-orion/orion_behaviours.git
