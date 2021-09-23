@@ -191,3 +191,4 @@ sim_mode
 rosrun orion_hsr_bringup open_day_start.tmux
 ```
 This will start the tmux (terminal multiplexer). Note that `sim_mode` should put you into a different terminal with `<local>` at the root.
+From the same terminal, run [ctrl+b], 4 (to go to window 4 in the terminal) and then press enter. (It should have `rosrun state_machines open_day_demo.py` already loaded). This will run the open day demo.
