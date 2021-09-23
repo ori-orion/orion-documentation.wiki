@@ -167,7 +167,10 @@ If you dont have python3-catkin-tooks installed yet, you can do by running:
 sudo apt install python3-catkin-tools python3-osrf-pycommon
 ```
 # Setup your environment
+
 ```
+mkdir  /opt/strands/mongodb_store
+
 rosparam set mongodb_port 62345
 rosparam set mongodb_host bob # note that if using multiple machines, 'localhost' is no good
 
