@@ -187,6 +187,7 @@ to start the simulation.
 
 Then run 
 ```
+sim_mode
 rosrun orion_hsr_bringup open_day_start.tmux
 ```
-This will start the tmux (terminal multiplexer).
+This will start the tmux (terminal multiplexer). Note that `sim_mode` should put you into a different terminal with `<local>` at the root.
