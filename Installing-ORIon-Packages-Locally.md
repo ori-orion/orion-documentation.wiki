@@ -10,15 +10,15 @@ For STRANDS
 ```
 sudo apt-get install python3-pymongo mongodb mongodb-dev
 ```
-TMUX
+**TMUX**
 ```
 sudo apt-get install tmux
 ```
-openni2 library required by openni2-camera package
+**openni2 library required by openni2-camera package**
 ```
 sudo apt-get install openni2-utils
 ```
-Speech Recognition dependencies
+**Speech Recognition dependencies**
 ```
 pip install nltk
 pip install SpeechRecognition
@@ -32,13 +32,13 @@ In IDLE (or in a python file), then run:
 >>>nltk.download('punkt')
 ```
 
-Semantic mapping dependencies
+**Semantic mapping dependencies**
 ```
 pip install shapely
 pip install ontospy
 ```
 
-Manipulation dependencies.
+**Manipulation dependencies**
 ```
 pip install imutils
 ```
