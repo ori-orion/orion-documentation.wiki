@@ -140,6 +140,7 @@ git clone git@github.com:ori-orion/strands_executive.git
 git clone git@github.com:ori-orion/orion_apps.git
 git clone git@github.com:ori-orion/orion_docker.git
 git clone git@github.com:ori-orion/orion-documentation.git
+git clone git@github.com:ori-orion/mongodb_store.git
 ```
 
 Note the following have been omitted:
@@ -155,11 +156,6 @@ rosdep install --from-paths src --ignore-src -r -y
 Check your outstanding dependencies:
 ```
 rosdep check --from-paths src --ignore-src -r -y
-```
-
-Maybe need the mongodb_store repo
-```
-git clone https://github.com/strands-project/mongodb_store.git
 ```
 
 # Building
