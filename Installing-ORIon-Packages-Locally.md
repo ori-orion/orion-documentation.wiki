@@ -26,11 +26,6 @@ pip install python-Levenshtein
 sudo apt install portaudio19-dev python3-pyaudio
 pip install logmmse
 ```
-# In IDLE (or in a python file), then run:
-# ```
-# >>>import nltk
-# >>>nltk.download('punkt')
-# ```
 
 **Semantic mapping dependencies**
 ```
