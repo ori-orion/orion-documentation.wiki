@@ -164,6 +164,16 @@ If you dont have python3-catkin-tooks installed yet, you can do by running:
 ```
 sudo apt install python3-catkin-tools python3-osrf-pycommon
 ```
+
+# A few more workspace set-up tasks
+## Speech recognition tmp folder
+The speech server saves .wav files to a temporary folder named `tmp`. You need to create one because it won't make one itself, and it will crash if the folder is absent.
+
+From the `orion_ws` root folder:
+```
+mkdir src/orion_speech_recognition/orion_asr/src/tmp
+```
+
 # Setup your environment
 
 ```
