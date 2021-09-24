@@ -189,7 +189,6 @@ rosrun mongodb_store mongodb_server.py
 # Running
 First you want to run 
 ```
-sim_mode
 roslaunch hsrb_gazebo_launch hsrb_megaweb2015_world.launch 
 ```
 to start the simulation.
