@@ -91,11 +91,7 @@ From orion_ws/src/
 ```
 git clone git@github.com:strands-project/strands_apps.git
 ```
-Then build with the rest of the orion_ws,
-
-## Other packages (that are slightly harder to install). I'm not sure if there's a neater way of downloading these, but this is what I've got at present.
-
-pcl-`sudo apt install libpcl-dev` (This doesn't seem to come with the visualisation folder which is creating a bug within gpg.)
+Then build with the rest of the orion_ws, later.
 
 # Preparing your workspace
 First, you will create a catkin workspace for the orion packages. It is suggested you do this from your home directory:
