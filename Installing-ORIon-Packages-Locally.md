@@ -113,7 +113,7 @@ TODO - replace with script to automate
 
 Note that `tmc_darknet`, `hsrb_tk1_tutorials`, `tmc_darknet_ros`, `orion_object_recognition`, `orion_behaviours` and `moveit_grasps` are denoted as [Depreciated] in the repository. These can therefore probably be ignored. If you already have these packages downloaded, use 
 ```
-catkin config --blacklist tmc_darknet hsrb_tk1_tutorials hsrb_darknet_tutorials tmc_darknet_ros tmc_yolo2_ros orion_object_recognition moveit_grasps
+catkin config --blacklist tmc_darknet hsrb_tk1_tutorials hsrb_darknet_tutorials tmc_darknet_ros tmc_yolo2_ros orion_object_recognition moveit_grasps bring_me_object memorize tidy_up wrs_behaviours
 ```
 to stop them from being built by catkin.
 ```
