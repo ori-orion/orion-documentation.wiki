@@ -174,6 +174,12 @@ From the `orion_ws` root folder:
 mkdir src/orion_speech_recognition/orion_asr/src/tmp
 ```
 
+## Install nltk resources
+The speech recognition package requires some additional nltk resources to be downloaded onto your computer. Run the script below to download and install them. Note that you only need to do this once.
+'''
+python3 src/orion_speech_recognition/orion_asr/scripts/download_nltk_resources.py
+'''
+
 # Setup your environment
 
 ```
