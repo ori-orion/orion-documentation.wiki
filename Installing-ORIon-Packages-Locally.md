@@ -25,6 +25,7 @@ pip install SpeechRecognition
 pip install python-Levenshtein
 sudo apt install portaudio19-dev python3-pyaudio
 pip install logmmse
+pip install pocketsphinx
 ```
 
 **Semantic mapping dependencies**
