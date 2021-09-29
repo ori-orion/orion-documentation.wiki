@@ -6,6 +6,7 @@
     * [[Installing ORIon Packages Locally]]
     * [[Connecting to the HSR for Remote ROS]]
     * [[HSR Mapping]]
+    * [[HSR Move Base [NEEDS TESTING] ]]
     * [[Running the Open Day Demo]] 
     * [[Running the object detector on the Alienware]]
     * [[Manipulation Setup]]
