@@ -4,6 +4,7 @@
 * How To
     * [[Installing HSR Packages and Simulator Locally]]
     * [[Installing ORIon Packages Locally]]
+    * [[Connecting to the HSR for Remote ROS]]
     * [[HSR Mapping]]
     * [[Running the Open Day Demo]] 
     * [[Running the object detector on the Alienware]]
