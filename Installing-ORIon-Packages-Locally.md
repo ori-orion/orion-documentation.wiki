@@ -113,6 +113,12 @@ Note that `tmc_darknet`, `hsrb_tk1_tutorials`, `tmc_darknet_ros`, `orion_object_
 catkin config --blacklist tmc_darknet hsrb_tk1_tutorials hsrb_darknet_tutorials tmc_darknet_ros tmc_yolo2_ros orion_object_recognition moveit_grasps bring_me_object memorize tidy_up wrs_behaviours
 ```
 to stop them from being built by catkin.
+
+There are also a number of branches which have a `noetic` branch. If you are using Python3 and Noetic then you'll need to checkout to `noetic` on the following branches:
+```
+orion_recognition, orion_apps, orion_speech_recognition, orion_manipulation, mongodb_store, orion_task_level_planning, orion_hsr, strands_navigation_priv, orion_semantic_map
+```
+The following are the packages you need to install:
 ```
 git clone git@github.com:ori-orion/orion_hsr.git
 git clone git@github.com:ori-orion/orion_behaviours.git
