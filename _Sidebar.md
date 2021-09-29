@@ -15,3 +15,4 @@
     * [[Setting a Ubuntu Laptop so that it doesn't suspend when the lid is closed]]
 * Competitions
     * [[Competition Manuals]]
+    * [[Writing Team Description Papers]]
