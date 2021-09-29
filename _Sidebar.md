@@ -2,7 +2,7 @@
 * Project Workflow
     * [[Job and Issue Tracking System]]
 * How To
-    * [[Installing HSR Packages & Simulator Locally]]
+    * [[Installing HSR Packages and Simulator Locally]]
     * [[Installing ORIon Packages Locally]]
     * [[HSR Mapping]]
     * [[Running the Open Day Demo]] 
