@@ -1,4 +1,4 @@
-# Installing HSR Packages Locally
+# Installing HSR Packages and Simulator Locally
 This will allow you to run the HSR simulation, as well as run remote ROS with the HSR.
 
 1. Install ROS – currently `ros-noetic-desktop-full` - see https://wiki.ros.org/noetic/Installation/Ubuntu
