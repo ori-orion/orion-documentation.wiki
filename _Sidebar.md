@@ -11,6 +11,7 @@
     * [[Running the object detector on the Alienware]]
     * [[Manipulation Setup]]
     * [[Using the Alienware with a wired connection while still enabling internet access]]
+    * [[Run RViz with HSR Configuration]]
 * Equipment
     * [[ORIon Equipment Locations]]
 * Troubleshooting
