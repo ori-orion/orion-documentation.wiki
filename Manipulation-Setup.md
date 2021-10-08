@@ -69,3 +69,6 @@ GPD is built with Catkin - our forked version is at https://github.com/ori-orion
 Note that if the Caffe installation location is changed, the FindCaffe cmake module needs to be updated:
 - The HINTS path under ``` find_path(Caffe_INCLUDE_DIR ... ``` needs to be updated to point to Caffe build/install/include
 - The HINTS path under ``` find_library(Caffe_LIBS ... ``` needs to be updated to point to Caffe build/install/lib
+
+# Further Reading
+More information is available at the orion_manipulation repo [readme file](https://github.com/ori-orion/orion_manipulation).
