@@ -121,16 +121,10 @@ orion_recognition, orion_apps, orion_speech_recognition, orion_manipulation, mon
 The following are the packages you need to install:
 ```
 git clone git@github.com:ori-orion/orion_hsr.git
-git clone git@github.com:ori-orion/orion_behaviours.git
-git clone git@github.com:ori-orion/moveit_grasps.git
 git clone git@github.com:ori-orion/orion_speech_recognition.git
-git clone git@github.com:ori-orion/orion_object_recognition.git
 git clone git@github.com:ori-orion/orion_manipulation.git
 git clone git@github.com:ori-orion/orion_semantic_map.git
 git clone git@github.com:ori-orion/strands_navigation_priv.git
-git clone git@github.com:ori-orion/tmc_darknet.git
-git clone git@github.com:ori-orion/tmc_darknet_ros.git
-git clone git@github.com:ori-orion/hsrb_tk1_tutorials.git
 git clone git@github.com:ori-orion/orion_tdp.git
 git clone git@github.com:ori-orion/orion_hsrb_manual.git
 git clone git@github.com:ori-orion/orion_recognition.git
@@ -144,6 +138,14 @@ git clone git@github.com:ori-orion/orion_apps.git
 git clone git@github.com:ori-orion/orion_docker.git
 git clone git@github.com:ori-orion/orion-documentation.git
 git clone git@github.com:ori-orion/mongodb_store.git
+
+[Depreciated packages]
+git clone git@github.com:ori-orion/orion_object_recognition.git
+git clone git@github.com:ori-orion/orion_behaviours.git
+git clone git@github.com:ori-orion/tmc_darknet.git
+git clone git@github.com:ori-orion/tmc_darknet_ros.git
+git clone git@github.com:ori-orion/hsrb_tk1_tutorials.git
+git clone git@github.com:ori-orion/moveit_grasps.git
 ```
 
 Note the following have been omitted:
