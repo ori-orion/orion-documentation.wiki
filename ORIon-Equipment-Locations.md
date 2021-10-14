@@ -9,7 +9,7 @@
 | Asus Xtion Pro Live | **TO CHECK** | With Matt Budd | 10/06/21 | |
 |Alienware i7 R5   | 27P4VN2   | Charlie's Desk, Johnny 5 Office, ORI  |10/06/21   |   |
 |Alienware m17 R3  | ST: CTVVN73; EX: 27928451631 | With Mark Finean | 10/06/21 | |
-|Alienware m17 R3  | **TO CHECK** | In Wall-E Office, ORI | 10/06/21 | |
+|Alienware m17 R3  | ST: FDHVN73 | With Benoit | 14/10/21 | |
 |Rotating Table | N/A | Charlie's Desk, Johnny 5 Office, ORI | 10/06/21 | |
 | Fold out tent for building object models | N/A | **TO CHECK** | 10/06/21 | |
 | HSR Laptop Mount | N/A | **TO CHECK** | 10/06/21| |
