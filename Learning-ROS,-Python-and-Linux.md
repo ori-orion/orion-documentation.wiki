@@ -5,7 +5,7 @@ This page contains useful links and resources for new-starters to learn the soft
 ### Contents
 1) [ROS](#ROS)
 2) [Python](#python)
-3) [Linux](Linux)
+3) [Linux](#Linux)
 
 # ROS
 The Robot Operating System (ROS) is a framework that makes robotics software development easier. It provides a large set of useful tools, libraries, and conventions to allow you to create modular, flexible, and interoperable robotics software. ROS provides a flexible abstraction layer to write code that works across a range of robot hardware and computation devices.
