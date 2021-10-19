@@ -17,7 +17,7 @@
 * Equipment
     * [[ORIon Equipment Locations]]
 * Training
-    * [Learning ROS, Python & Linux](https://github.com/ori-orion/orion-documentation/wiki/Learning-ROS,-Python-&-Linux)
+    * [[Learning ROS, Python and Linux]]
 * Troubleshooting
     * [[Setting a Ubuntu Laptop so that it doesn't suspend when the lid is closed]]
 * Competitions
