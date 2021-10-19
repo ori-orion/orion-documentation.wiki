@@ -29,6 +29,23 @@ ROS is used extensively in the Team ORIon codebase to interface between the diff
 * Complete the Beginner [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)
 
 # Python
+Python is a popular programming language. It was created by Guido van Rossum, and released in 1991.
+
+It is used for:
+* web development (server-side),
+* software development,
+* mathematics,
+* system scripting.
+
+[This page](https://www.w3schools.com/python/python_intro.asp) gives a very good high-level introduction on the Python programming language.
+
+#### Recommended Reading/Tutorials
+* [Official Python Website - About Page](https://www.python.org/about/)
+* [Python Tutorial for Beginners](https://python.land/python-tutorial)
+* [Python Object Oriented Programming LinkedIn Learning Course](https://www.linkedin.com/learning/python-object-oriented-programming/python-object-oriented-programming) (Requires Oxford SSO LinkedIn Learning account)
+* [Python Programming Style Guide](https://www.python.org/dev/peps/pep-0008/)
+* [Python Unit Testing](https://python-packaging.readthedocs.io/en/latest/testing.html)
+* [Python Logging System](https://www.python.org/dev/peps/pep-0282/)
 
 # Linux
 Linux is a version of the UNIX operating system. [Ubuntu](https://ubuntu.com/about) is an easy-to-use Linux Desktop; it is the most common flavour of Linux Desktop.
