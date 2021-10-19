@@ -14,14 +14,17 @@ A key part of this is the UDP/TCP communication layer provided by ROS, which all
 
 ROS is **not** an operating system in the traditional sense (i.e., Windows, Mac, Linux)
 
-Suggested Reading
+#### Suggested Reading
 * [About ROS](http://www.ros.org/about-ros)
-* Getting Started
+* [Getting Started](http://wiki.ros.org/ROS/StartGuide)
   * [Introduction](http://wiki.ros.org/ROS/Introduction) 
   * [Concepts](http://wiki.ros.org/ROS/Concepts)
   * [Higher-Level Concepts](http://wiki.ros.org/ROS/Higher-Level%20Concepts)
   * [Client Libraries](http://wiki.ros.org/Client%20Libraries)
 
+#### Next Steps
+* [Install ROS on Ubuntu](http://wiki.ros.org/noetic/Installation/Ubuntu)
+* Complete the Beginner [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)
 
 # Python
 
