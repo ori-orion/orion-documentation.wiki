@@ -4,7 +4,7 @@ This page contains useful links and resources for new-starters to learn the soft
 
 ### Contents
 1) [ROS](#ROS)
-2) [Python](#python)
+2) [Python](#Python)
 3) [Linux](#Linux)
 
 # ROS
