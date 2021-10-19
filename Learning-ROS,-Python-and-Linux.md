@@ -39,6 +39,8 @@ It is used for:
 
 [This page](https://www.w3schools.com/python/python_intro.asp) gives a very good high-level introduction on the Python programming language.
 
+Since the majority of the ORIon codebase is written in Python, it is important to have an intermediate knowledge of Python and object-oriented programming (OOP) in Python.
+
 #### Recommended Reading/Tutorials
 * [Official Python Website - About Page](https://www.python.org/about/)
 * [Python Tutorial for Beginners](https://python.land/python-tutorial)
