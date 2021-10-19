@@ -16,7 +16,7 @@ ROS is **not** an operating system in the traditional sense (i.e., Windows, Mac,
 
 ROS is used extensively in the Team ORIon codebase to interface between the different sub-system software and robot hardware (e.g., sensor drivers). The ROS Python client library is primarily used in ORIon (but there are client libraries for other programming languages, such as C++ and Java).
 
-#### Suggested Reading
+#### Recommended Reading
 * [About ROS](http://www.ros.org/about-ros)
 * [Getting Started](http://wiki.ros.org/ROS/StartGuide)
   * [Introduction](http://wiki.ros.org/ROS/Introduction) 
@@ -31,3 +31,11 @@ ROS is used extensively in the Team ORIon codebase to interface between the diff
 # Python
 
 # Linux
+Linux is a version of the UNIX operating system. [Ubuntu](https://ubuntu.com/about) is an easy-to-use Linux Desktop; it is the most common flavour of Linux Desktop.
+
+Since Linux is the only operating system officially supported by ROS, the ORIon codebase only works on devices running a Linux operating system (either natively, or possibly within a Docker container in the future!).
+
+Linux, and by extension ROS, is largely command-line driven. There are GUIs for standard commercial software programs (e.g., Google Chrome, Spotify, Slack), however open-source software projects such as ROS  predominantly use command-line interfaces. It is **highly recommended** that you become familiar with the Linux command-line and common commands (e.g., `cd`, `ls`).
+
+#### Recommended Reading
+* [UNIX Introduction and Tutorials For Beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/)
