@@ -16,6 +16,8 @@
     * [[Updating HSR Software]]
 * Equipment
     * [[ORIon Equipment Locations]]
+* Training
+    * Coming Soon
 * Troubleshooting
     * [[Setting a Ubuntu Laptop so that it doesn't suspend when the lid is closed]]
 * Competitions
