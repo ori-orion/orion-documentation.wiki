@@ -25,7 +25,7 @@ ROS is used extensively in the Team ORIon codebase to interface between the diff
   * [Client Libraries](http://wiki.ros.org/Client%20Libraries)
 
 #### Next Steps
-* [Install ROS on Ubuntu](http://wiki.ros.org/noetic/Installation/Ubuntu)
+* [Install ROS on Ubuntu](http://wiki.ros.org/noetic/Installation/Ubuntu) (please install ROS "Noetic" - it is the current long-term-support ROS distribution)
 * Complete the Beginner [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)
 
 # Python
