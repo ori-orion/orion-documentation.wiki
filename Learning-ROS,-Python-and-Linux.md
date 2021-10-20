@@ -4,6 +4,8 @@ This page contains useful links and resources for new-starters to learn the soft
 1) [ROS](#ROS)
 2) [Python](#Python)
 3) [Linux](#Linux)
+4) [Docker](#Docker)
+5) [Git](#Git)
 
 # ROS
 The Robot Operating System (ROS) is a framework that makes robotics software development easier. It provides a large set of useful tools, libraries, and conventions to allow you to create modular, flexible, and interoperable robotics software. ROS provides a flexible abstraction layer to write code that works across a range of robot hardware and computation devices.
@@ -56,3 +58,18 @@ Linux, and by extension ROS, is largely command-line driven. There are GUIs for 
 
 #### Recommended Reading
 * [UNIX Introduction and Tutorials For Beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/)
+
+# Docker
+[Docker](https://www.docker.com/) is a lightweight containerisation platform, and the most popular of its kind.
+
+As different ORIon members may run different OSes (e.g. Ubuntu 18.04/20.04, MacOS, Windows), we use Docker to provide a standardised container for the HSR simulation (and for the real robot in the future) that runs Ubuntu 20.04.
+
+#### Recommend Reading/Tutorials
+* [Installing Docker](https://docs.docker.com/get-docker/)
+* [Getting Started with Docker](https://docs.docker.com/get-started/)
+
+# Git
+Git is a widely used version control system, which we use to store/work with all ORIon code. 
+
+#### Recommended Reading/Tutorials
+* [Git Tutorial](https://learngitbranching.js.org/)
