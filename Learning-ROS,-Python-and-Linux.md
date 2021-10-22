@@ -1,5 +1,18 @@
 This page contains useful links and resources for new-starters to learn the software tools commonly used in Team ORIon.
 
+For new-starters, here is the suggested order of learning
+1) Linux
+2) Docker \* 
+3) ROS
+4) Git \**
+5) Python \***
+
+\* You only need to learn Docker if you are running the software in a Docker image. You can skip this if you are running the software on a operative system natively on your computer.
+
+\** At this point, you will be able to install the ORIon codebase and run the HSR in the Gazebo simulator (see [here](https://github.com/ori-orion/orion-documentation/wiki/Installing-HSR-Packages-and-Simulator-Locally) and [here](https://github.com/ori-orion/orion-documentation/wiki/Installing-ORIon-Packages-Locally))
+
+\*** After this, you are able to contribute to the ORIon codebase - congratulations!
+
 ### Contents
 1) [ROS](#ROS)
 2) [Python](#Python)
