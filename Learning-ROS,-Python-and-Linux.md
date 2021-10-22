@@ -1,6 +1,6 @@
 This page contains useful links and resources for new-starters to learn the software tools commonly used in Team ORIon.
 
-For new-starters, here is the suggested order of learning
+This is the suggested order of learning
 1) Linux
 2) Docker \* 
 3) ROS
