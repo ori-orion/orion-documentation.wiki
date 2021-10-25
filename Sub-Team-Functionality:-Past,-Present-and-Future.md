@@ -1,3 +1,7 @@
+This page contains a snapshot of existing functionality for each sub-team, as well as work that is currently under development and future development functionality/tasks.
+
+For the most up-to-date operational status of each sub-team, please see the sub-team Kanban project boards [here](https://github.com/orgs/ori-orion/projects).
+
 ### Manipulation Sub-Team
 Existing Functionality
 * Neural-network based grasp pose optimisation using GPD (https://github.com/atenpas/gpd).
