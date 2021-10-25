@@ -67,3 +67,9 @@ Future Functionality/Tasks
 * Tidy up the interface to the back-end MongoDB, make classes/data structures more concise and consistent, and review MongoDB-Python data-type conversions
 * Currently the representations of observations and objects are one and the same in the database. Setting it up so that each observation is a separate entry in the database would allow for the computation of trajectories and the use of Bayesian probabilities to tell whether two observations are from the same object instance.
   * This is a major structural change and so probably a long-term one
+
+### Perception Sub-Team
+Coming soon...
+
+### Speech/Human-Robot Interaction Sub-Team
+Coming soon...
