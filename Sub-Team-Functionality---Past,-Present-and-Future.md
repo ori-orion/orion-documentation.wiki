@@ -1,0 +1,65 @@
+### Manipulation Sub-Team
+Existing Functionality
+* Neural-network based grasp pose optimisation using GPD (https://github.com/atenpas/gpd).
+* Manipulation (pick, place, orientation) of carryable objects with collision avoidance.
+* Handle detection to enable the robot to open and close doors and drawers.
+
+Under Development
+* Integration and testing of new collision avoidance software.
+* Automatic GPU-enabled simulation through Docker to allow quick setup for working on manipulation tasks without the robot.
+* Testing of all actions on real robot with competition-like tasks, identifying which tasks fail with the current system and why.
+
+Future Functionality/Tasks
+* Current system:
+  * Enabling the robot to pick items up and put items down on the floor rather than on higher surfaces.
+  * Improve manipulation performance by offloading object detection in point clouds to HSR GPU (NVIDIA Jetson) and optimising the grasp NN architecture.
+* Review of current state-of-the-art methods and how we could make use of these.
+  * E.g. starting from review papers such as https://arxiv.org/pdf/1905.06658.pdf.
+  * Talking to ORI researchers with publications in this field and whether any of their work could be integrated.
+  * This could enable e.g. dynamic/in-motion pick-and-place and other things the current system cannot do.
+* Additional system design+integration with vision and semantic mapping components so that objects to be manipulated can be internally kept track of throughout the perception-planning-manipulation-perception pipeline.
+
+### Task-Level Planning Sub-Team
+Existing Functionality
+* A definition of complex and robust task-level robot behaviours through the use of [SMACH state machines](http://wiki.ros.org/smach)
+  * Hierarchical and re-usable action sequences to compose intelligent behaviours
+  * Contingency behaviours to allow the robot to recover from action failures and unexpected outcomes
+* A definition of the robot's action set, used to undertake its tasks
+* Utilising capabilities provided by other sub-teams (e.g., human speech recognition, grasp actions, perception) via ROS action server interfaces
+
+Under Development
+* Improving documentation for ROS action server interfaces and state machine launch process
+* Future Functionality/Tasks
+* Create sub-state machines for common tasks to reduce code duplication and permit re-use in state machines for different competitions and demonstrations
+* Implement unit tests to validate state transitions and data-passing
+* Increase interaction with other sub-system components to make state-machine behaviour more dynamic (e.g., compute the waypoint for a navigation task instead of using a hard-coded value)
+* Develop the capability for online planning for particular tasks (e.g., search the house for a specific object and bring it back), to generate dynamic action sequences to complete a task given the current state/belief of the environment
+* Tidy up existing state machine code and separate code into logical groupings (e.g., common functionality, speech, manipulation, perception)
+* Develop functionality to convert parsed general purpose service robot (GPSR) operator commands (e.g., "bring me a drink from the shelf") into SMACH state machines to complete the GPSR competition task at the next RoboCup@Home event - GPSR commands are pseudo-randomly selected by the referees and issued directly to the HSR.
+
+### Semantic Mapping Sub-Team
+Existing Functionality
+* Maintains a basic semantic map of the environment (e.g., entrance foyer, kitchen, living room)
+  * Interfaces with an RVIZ plug-in to visualise the semantic map on top of the geometric map, and provide a GUI for creating and editing the semantic map regions
+* Maintains a semantic object map (SOM) of observations of object classes (e.g., water bottle)
+  * Defines a prior probability distribution of possible object class room locations
+  * Not currently implemented but intended to be used by the robot before it first observes an instance of the object class
+  * Defined in an external file (priors.csv) so it is relatively easy to edit
+* Implements an interface to the MongoDB back-end database to store observation records and submit queries for records matching user-defined semantic and location-based constraints. (Note that this is mongodb_store)
+* Evaluates relative position relationships between objects (e.g., is object A above object B?, are there any objects to the left of object C?, are there any objects in the living room?)
+* Computes semantic object class similarity (e.g., how semantically similar is an apple to a banana?, how about to a book?) using the OWL ontology format.
+  * Only basic functionality is implemented here, as well as only a basic similarity tree
+* Implements an interface to other sub-systems via ROS services
+* Unit tests to validate software
+
+Under Development
+* Integration with Ethical Black Box Human-Robot Dialogue project
+* Port to Python 3 and verify in simulation
+
+Future Functionality/Tasks
+* Integrate the prior probability distribution of possible object class room locations with the location-based SOM DB query ROS service call
+* Integrate the semantic object map and relative positioning relations with the speech sub-team to allow operators to ask the HSR what it knows about objects in the environment (e.g., where is the water bottle?, are there any books in the living room?) and the HSR to ask operators questions to clarify partially-defined or ambiguous commands (e.g., there are three books on the table - which one do you want me to pick up: left, middle, or right?)
+* Integrate the probabilistic object class location functionality with task-level-planning, to permit the HSR to perform an automated search, to complete a "fetch-me" task for a previously unobserved object
+* Tidy up the interface to the back-end MongoDB, make classes/data structures more concise and consistent, and review MongoDB-Python data-type conversions
+* Currently the representations of observations and objects are one and the same in the database. Setting it up so that each observation is a separate entry in the database would allow for the computation of trajectories and the use of Bayesian probabilities to tell whether two observations are from the same object instance.
+  * This is a major structural change and so probably a long-term one
