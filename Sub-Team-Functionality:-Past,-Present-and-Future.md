@@ -2,6 +2,10 @@ This page contains a snapshot of existing functionality for each sub-team, as we
 
 For the most up-to-date operational status of each sub-team, please see the sub-team Kanban project boards [here](https://github.com/orgs/ori-orion/projects).
 
+### Contents
+1) [Manipulation](#manipulation-sub-team)
+1) [Task Level Planning](#task-level-planning-sub-team)
+
 ### Manipulation Sub-Team
 #### Existing Functionality
 * Neural-network based grasp pose optimisation using GPD (https://github.com/atenpas/gpd).
@@ -90,5 +94,34 @@ For the most up-to-date operational status of each sub-team, please see the sub-
 * Github
 * Work with sensors, so knowledge of how to get the data output from a sensor into a python environment and be able to play around with it
 
-### Speech/Human-Robot Interaction Sub-Team
-Coming soon...
+### Human-Robot Interaction Sub-Team (Formerly Speech)
+#### Existing functionality
+* Audio capture
+  * The robot has a microphone and it has an incoming audio stream. When the speech server is called, we start listening to it. Because some speech to text APIs only work with audio files, we apply a heuristic to identify long sliences in the speech and save the audio as an audio file accordingly.  
+* Speech to text
+  * We use both a cloud API (Google Speech to Text) as well as some offline methods as backup when there isn’t a working WiFi. When we perform speech to text, the code first tries the Google Speech to Text, and if it doesn’t work, call either PocketSphinx or Wavenet, which are both backup methods. However these methods tend to work poorly compared to the cloud API, sometimes with nonsensical words. This is why we also use Levenstein distance with candidate texts to identify which option was closest. (So it becomes a classification problem)
+  * There is also the method of using Julius (an in-built speech recogniser), which has been used in WRS 2018. This has to be configured manually with a phonetics dictionary.
+  * We also added some semantic robustness to the speech classification by using WordNet (identifying synonymous words during the classification step) so that phrases with similar meanings can be picked up.
+* Hotword detection
+  * We used to have Snowboy as a hotword detector (When the robot’s name is called, or someone says “Ready”, the robot can react to it). This is more robust and quicker than speech to text. However, Snowboy was discontinued so we’ll have to look for something new.
+
+#### Under development
+* Nothing major on-going
+
+#### Future Development
+* Speech recognition
+  * Need to find a substitute for Snowboy for hotword detection
+  * Identifying multiple speakers (there are APIs that are available, as well as some off-line methods https://paperswithcode.com/task/speaker-recognition)
+  * Identifying direction of audio signals (there are multiple microphones on the robot)
+  * Noise reduction in loud venues
+  * Natural sound recognition (e.g. door knocking)
+  * Make speech classification more robust (both performance-wise and in terms of variation of word choices) and more user-friendly
+* Human Robot Interaction
+  * Add more functionality to have a human-friendly interaction / dialogue.
+  * Allow empirical debugging of the robot (maybe by asking “what are you thinking now?”, “why did you do this?”)
+
+#### Skills required:
+* Python
+* Github
+* Google Cloud API / Microsoft Azure API
+* PyTorch
