@@ -69,7 +69,25 @@ Future Functionality/Tasks
   * This is a major structural change and so probably a long-term one
 
 ### Perception Sub-Team
-Coming soon...
+
+Existing functionality
+* There is an object detection functionality, which uses a pytorch pre-trained model to detect objects from the cameras
+* We then process the results from the model, so we don’t have overlapping bounding boxes for the same thing, and only objects with a degree of confidence get published
+* There is a rudimentary depth perception function in it too
+
+Under development
+* Human recognition detection functionality, using a similar approach to the object detector
+* A more evolved approach to the depth perception
+
+Future Development
+* We would like to be able to tune the object detector model, so we can give it photos of a specific object before a competition, and then be able to identify that object precisely
+* Eventually, we can move onto tracking and history, so know where an object is over time
+
+Skills Required
+* Python
+* Pytorch
+* Github
+* Work with sensors, so knowledge of how to get the data output from a sensor into a python environment and be able to play around with it
 
 ### Speech/Human-Robot Interaction Sub-Team
 Coming soon...
