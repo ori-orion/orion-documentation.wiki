@@ -5,6 +5,9 @@ For the most up-to-date operational status of each sub-team, please see the sub-
 ### Contents
 1) [Manipulation](#manipulation-sub-team)
 1) [Task Level Planning](#task-level-planning-sub-team)
+1) [Semantic Mapping](#semantic-mapping-sub-team)
+1) [Perception](#perception-sub-team)
+1) [Human-Robot Interaction](#human-robot-interaction-sub-team)
 
 ### Manipulation Sub-Team
 #### Existing Functionality
@@ -94,7 +97,8 @@ For the most up-to-date operational status of each sub-team, please see the sub-
 * Github
 * Work with sensors, so knowledge of how to get the data output from a sensor into a python environment and be able to play around with it
 
-### Human-Robot Interaction Sub-Team (Formerly Speech)
+### Human-Robot Interaction Sub-Team 
+(Formerly Speech)
 #### Existing functionality
 * Audio capture
   * The robot has a microphone and it has an incoming audio stream. When the speech server is called, we start listening to it. Because some speech to text APIs only work with audio files, we apply a heuristic to identify long sliences in the speech and save the audio as an audio file accordingly.  
