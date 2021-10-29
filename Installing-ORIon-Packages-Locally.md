@@ -3,7 +3,7 @@
 This will allow you to run the ori-orion code on your computer.
 
 # Prerequisites
-This guide assumes you have completed the instructions here: [Installing HSR Packages Locally](Installing-HSR-Packages-Locally).
+This guide assumes you have completed the instructions here: [Installing HSR Packages Locally](Installing-HSR-Packages-and-Simulator-Locally).
 
 Other software dependencies
 For STRANDS
