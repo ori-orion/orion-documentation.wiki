@@ -41,6 +41,9 @@ ROS is used extensively in the Team ORIon codebase to interface between the diff
 * [Install ROS on Ubuntu](http://wiki.ros.org/noetic/Installation/Ubuntu) (please install ROS "Noetic" - it is the current long-term-support ROS distribution)
 * Complete the Beginner [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)
 
+#### Other Good Resources
+* [TU Delft ROS Online Course](https://ocw.tudelft.nl/courses/hello-real-world-ros-robot-operating-system/)
+
 # Python
 Python is a popular programming language. It was created by Guido van Rossum, and released in 1991.
 
