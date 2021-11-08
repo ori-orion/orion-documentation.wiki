@@ -1,4 +1,4 @@
-**WORK-IN-PROGRESS - NOT YET READY FOR USE**
+**This is mostly complete, but there may be some minor recent changes.**
 
 This will allow you to run the ori-orion code on your computer.
 
@@ -138,6 +138,7 @@ git clone git@github.com:ori-orion/orion_apps.git
 git clone git@github.com:ori-orion/orion_docker.git
 git clone git@github.com:ori-orion/orion-documentation.git
 git clone git@github.com:ori-orion/mongodb_store.git
+git clone git@github.com:ori-orion/orion_simulation.git
 
 [Depreciated packages]
 git clone git@github.com:ori-orion/orion_object_recognition.git
