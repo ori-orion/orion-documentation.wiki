@@ -67,6 +67,8 @@ rosrun orion_recognition start_vision.tmux
 
 After a brief delay, you should see images from the RGB-D camera, with the detected object bounding boxes.
 
+TODO - there are some workspace sourcing commands in the `start_vision.tmux` script that need to be updated to work with the local computer rather than on the Alienware and/or HSR robot.
+
 ## Launch the Open Day Demo 
 ### Setting parameters
 Currently, the configuration of the open day demo is done entirely through hard-coded values in the [open_day_demo.py](https://github.com/ori-orion/orion_task_level_planning/blob/master/state_machines/src/open_day_demo.py) script. This includes parameters such as where the HSR should go to converse with the human operator and where it should go to approach the object to be picked up.
