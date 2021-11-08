@@ -105,3 +105,5 @@ Follow the instructions at the [Running the Open Day Demo Wiki page](https://git
 
 ### Run-time
 You will need to provide the voice commands to the HSR in simulation. Keep an eye on the speech TMUX pane for these prompts - there is no robot text-to-speech capability in simulation.
+
+Only the "bottle" object is supported in this simulation. See the top of the open_day_demo.py script to see which operator names are supported.
