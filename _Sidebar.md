@@ -7,6 +7,7 @@
     * [[Connecting to the HSR for Remote ROS]]
     * [[HSR Mapping]]
     * [[HSR Move Base [NEEDS TESTING] ]]
+    * [[HSR NVIDIA Jetson TK1]]
     * [[Running the Open Day Demo]]
     * [[Running the object detector on the Alienware]]
     * [[Run the Open Day Demo in Gazebo Simulation]]
