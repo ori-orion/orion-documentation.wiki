@@ -110,7 +110,7 @@ TODO - replace with script to automate
 
 Note that `tmc_darknet`, `hsrb_tk1_tutorials`, `tmc_darknet_ros`, `orion_object_recognition`, `orion_behaviours` and `moveit_grasps` are denoted as [Depreciated] in the repository. These can therefore probably be ignored. If you already have these packages downloaded, use 
 ```
-catkin config --blacklist tmc_darknet hsrb_tk1_tutorials hsrb_darknet_tutorials tmc_darknet_ros tmc_yolo2_ros orion_object_recognition moveit_grasps bring_me_object memorize tidy_up wrs_behaviours
+catkin config --blacklist tmc_darknet hsrb_tk1_tutorials hsrb_darknet_tutorials tmc_darknet_ros tmc_vision_msgs tmc_yolo2_ros orion_object_recognition moveit_grasps bring_me_object memorize tidy_up wrs_behaviours
 ```
 to stop them from being built by catkin.
 
@@ -151,7 +151,7 @@ git clone git@github.com:ori-orion/moveit_grasps.git
 Note the following have been omitted:
 * ori-orion/strands_navigation (possible duplicate package, see [here](https://github.com/orgs/ori-orion/projects/1#card-68519765))
 * ori-orion/hsrb_samples (build issue, see [here](https://github.com/ori-orion/hsrb_samples/issues/1#issue-993342573))
-* ori-orion/tmc_darknet_ros (our version is deprecated, so just use the one provided in the Toyota ROS Noetic install. See this [Project Card](https://github.com/orgs/ori-orion/projects/1#card-75356629))
+* ori-orion/tmc_darknet_ros (our version is deprecated, so just use the one provided in the Toyota ROS Noetic install. See this [Project Card](https://github.com/orgs/ori-orion/projects/1#card-75356629)). The three packages are also blacklisted in catkin config.
 
 
 Install software dependencies of the source packages by using rosdep from the `orion_ws` base directory:
