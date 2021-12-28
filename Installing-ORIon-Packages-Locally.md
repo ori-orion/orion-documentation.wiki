@@ -151,7 +151,7 @@ git clone git@github.com:ori-orion/moveit_grasps.git
 Note the following have been omitted:
 * ori-orion/strands_navigation (possible duplicate package, see [here](https://github.com/orgs/ori-orion/projects/1#card-68519765))
 * ori-orion/hsrb_samples (build issue, see [here](https://github.com/ori-orion/hsrb_samples/issues/1#issue-993342573))
-* ori-orion/tmc_darknet_ros (our version is deprecated, so just use the one provided in the Toyota ROS Noetic install)
+* ori-orion/tmc_darknet_ros (our version is deprecated, so just use the one provided in the Toyota ROS Noetic install. See this [Project Card](https://github.com/orgs/ori-orion/projects/1#card-75356629))
 
 
 Install software dependencies of the source packages by using rosdep from the `orion_ws` base directory:
