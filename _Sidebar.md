@@ -18,6 +18,7 @@
     * [[Updating HSR Software]]
 * Equipment
     * [[ORIon Equipment Locations]]
+    * [[HSRB #72-Hardware and Software Version History]]
 * Training & Learning
     * [[Learning ROS, Python and Linux]]
     * [[Sub-Team-Functionality: Past, Present and Future]]
