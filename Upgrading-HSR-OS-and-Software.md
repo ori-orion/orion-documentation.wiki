@@ -6,3 +6,5 @@ It's best practice to back up the current state of the HSR's HDD to an image, be
 
 # Write the new Image
 TODO - follow this guide: https://docs.hsr.io/hsrb_user_manual_en/howto/clean_install.html
+
+* See: https://github.com/ori-orion/orion-documentation/wiki/HSRB-%2372-Hardware-and-Software-Version-History
