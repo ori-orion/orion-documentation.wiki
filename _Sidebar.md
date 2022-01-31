@@ -15,7 +15,7 @@
     * [[Using the Alienware with a wired connection while still enabling internet access]]
     * [[Run RViz with HSR Configuration]]
     * [[Using the HSR with Matlab]]
-    * [[Upgrading HSR OS & Software]]
+    * [[Upgrading HSR OS and Software]]
     * [[Updating HSR Software]]
 * Equipment
     * [[ORIon Equipment Locations]]
