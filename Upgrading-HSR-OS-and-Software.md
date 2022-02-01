@@ -9,9 +9,20 @@ After you have backed up the HSR CPU image, you can now write the new HSR image.
 
 Also, you need to know the HSR's model specs in order to download the correct HSR image. There are general instructions for how to do this in the guide linked above. For our HSR (unit #72), the specs have been recorded and can be found [here](https://github.com/ori-orion/orion-documentation/wiki/HSRB-%2372-Hardware-and-Software-Version-History).
 
+Be sure to run the HSR diagnostics via the web-based diagnostics tool (this is explained in the Toyota install guide)
+
 After completing this step, the HSR will now have a completely fresh install of the OS (eg Ubuntu 20.04) along with the base HSR software (including ROS), and thus the HSR is now able to complete its start-up procedure.
 
 From a systems integration perspective, it is important to note that the base HSR ROS functionality (incl. run-time components such as roscore) is contained and executed within a Docker container (which was included in the HSR image). This means that, immediately after installing the HSR image, there is no ROS installation accessible from any of the HSR users (i.e., the HSR user profile environments are different to the Docker container environment). To allow us to install ORIon packages, and other helpful ROS tools (e.g., command-line tools such as `rostopic`), we now need to set up the HSR's development environment as described in the next section.
 
 # Set Up Development Environment on HSR (Install ROS Noetic, Toyota Packages, ORIon Packages)
-TODO 
+In this step, we will set up the HSR's development environment so that we can install/build and use ROS Noetic, the Toyota packages, and the ORIon packages in the environment of the HSR's `administrator` user.
+
+Sub-steps:
+* [Installing HSR Packages and Simulator Locally](https://github.com/ori-orion/orion-documentation/wiki/Installing-HSR-Packages-and-Simulator-Locally) (includes ROS installation)
+* [Installing ORIon Packages Locally](https://github.com/ori-orion/orion-documentation/wiki/Installing-ORIon-Packages-Locally)
+
+After completing these steps, the environment should be installed and configured and ready to use.
+
+# Test, Test, Test
+Again, it is highly recommended that you verify correct functionality of all system components and robot behaviours after completing the install.
