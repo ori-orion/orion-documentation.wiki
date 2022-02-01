@@ -94,6 +94,14 @@ git clone git@github.com:strands-project/strands_apps.git
 ```
 Then build with the rest of the orion_ws, later.
 
+## fremen_server
+fremen_server is a dependency of strands_navigation_priv.
+From orion_ws/src/
+```
+git clone git@github.com:strands-project/fremen.git
+```
+Then build with the rest of the orion_ws, later.
+
 # Preparing your workspace
 First, you will create a catkin workspace for the orion packages. It is suggested you do this from your home directory:
 ```
