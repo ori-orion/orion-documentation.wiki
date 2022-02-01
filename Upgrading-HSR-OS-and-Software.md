@@ -32,7 +32,7 @@ Sub-steps:
 * Configure PS3 DualShock3 Controller button mappings (see below)
 
 ## Configure PS3 DualShock3 Controller button mappings
-TODO - add this step
+TODO - add this step. See https://qa.hsr.io/en/question/2156/the-dualshock3-button-layout-on-the-development-pc-ubuntu-1804-differs-from-ubuntu-1604/
 
 ## Conclusion
 After completing these steps, the environment should be installed and configured and ready to use.
