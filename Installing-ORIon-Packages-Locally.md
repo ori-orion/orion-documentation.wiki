@@ -155,6 +155,10 @@ Note the following have been omitted:
 * ori-orion/hsrb_samples (build issue, see [here](https://github.com/ori-orion/hsrb_samples/issues/1#issue-993342573))
 * ori-orion/tmc_darknet_ros (our version is deprecated, so just use the one provided in the Toyota ROS Noetic install. See this [Project Card](https://github.com/orgs/ori-orion/projects/1#card-75356629)). The three packages are also blacklisted in catkin config.
 
+Make sure rosdep is installed. This step is included here because if rosdep is not installed, apt will suggest the wrong package to install (`python3-rosdep2`).
+```
+sudo apt install python3-rosdep
+```
 
 Install software dependencies of the source packages by using rosdep from the `orion_ws` base directory:
 ```
