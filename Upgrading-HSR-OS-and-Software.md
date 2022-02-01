@@ -29,7 +29,12 @@ In this step, we will set up the HSR's development environment so that we can in
 Sub-steps:
 * [Installing HSR Packages and Simulator Locally](https://github.com/ori-orion/orion-documentation/wiki/Installing-HSR-Packages-and-Simulator-Locally) (includes ROS installation)
 * [Installing ORIon Packages Locally](https://github.com/ori-orion/orion-documentation/wiki/Installing-ORIon-Packages-Locally)
+* Configure PS3 DualShock3 Controller button mappings (see below)
 
+## Configure PS3 DualShock3 Controller button mappings
+TODO - add this step
+
+## Conclusion
 After completing these steps, the environment should be installed and configured and ready to use.
 
 # Test, Test, Test :hammer:
