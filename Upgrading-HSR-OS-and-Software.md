@@ -1,7 +1,9 @@
 # Purpose
-The purpose of this page is to explain the steps needed to upgrade the HSR's operating system and Toyota-supplied software. This is different to updating between Toyota's HSR software releases -- this process will completely wipe the HSR's harddrive, and if not done correctly has the potential to corrupt the harddrive.
+The purpose of this page is to explain the steps needed to upgrade the HSR's operating system and Toyota-supplied software. 
 
-**Please read the instructions and tread carefully.** :exclamation::exclamation::exclamation: 
+> :warning: This is different to updating between Toyota's HSR software releases -- this process will completely wipe the HSR's harddrive, and if not done correctly has the potential to corrupt the harddrive.
+> 
+> **Please read the instructions and tread carefully.**
 
 Note that the ORI engineering team and Tom Dobra may be of assistance during this process.
 
