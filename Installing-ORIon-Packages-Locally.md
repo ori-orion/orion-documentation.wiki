@@ -139,8 +139,10 @@ git clone git@github.com:ori-orion/orion_docker.git
 git clone git@github.com:ori-orion/orion-documentation.git
 git clone git@github.com:ori-orion/mongodb_store.git
 git clone git@github.com:ori-orion/orion_simulation.git
+```
 
-[Depreciated packages]
+Depreciated packages (DO NOT INSTALL)(This list will be removed from this guide soon)
+```
 git clone git@github.com:ori-orion/orion_object_recognition.git
 git clone git@github.com:ori-orion/orion_behaviours.git
 git clone git@github.com:ori-orion/tmc_darknet.git
