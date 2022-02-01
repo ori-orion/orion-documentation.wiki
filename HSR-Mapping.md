@@ -2,7 +2,7 @@
 
 ## Creating Occupancy Map
 SSH into the HSR and run the following commands:
-1. `source /opt/ros/melodic/setup.bash`
+1. `source /opt/ros/noetic/setup.bash`
 2. `rosnode kill /pose_integrator`
 3. Run one of the following:
     * `rosrun hector_mapping hector_mapping _map_size:=2048 _map_resolution:=0.05 _pub_map_odom_transform:=true _scan_topic:=/hsrb/base_scan _use_tf_scan_transformation:=false _map_update_angle_thresh:=2.0 _map_update_distance_thresh:=0.10 _scan_subscriber_queue_size:=1 _update_factor_free:=0.39 _update_factor_occupied:=0.85 _base_frame:=base_range_sensor_link`
@@ -27,13 +27,13 @@ SSH into the HSR and run the following commands:
 ## Create Topological Map:
 
 1. To ensure the robot updates its map information, you may want to press its emergency stop button to stop/start all the nodes again.
-2. SSH into HSR and run the following command: `roslaunch mongodb_store mongodb_store.launch db_path:=/home/administrator/db`.
+2. SSH into HSR and run the following command: `roslaunch mongodb_store mongodb_store.launch db_path:=/home/administrator/orion_ws/db`.
 3. SSH into HSR in another terminal and run the command: `rosrun topological_utils insert_empty_map.py name_of_topological_map` (This will have inserted an empty map into the mongo database).
 
 ## Edit the Topological Map:
 
 1. Kill any mongo/topological_navigation instances already running.
-2. Run: `roslaunch topological_rviz_tools strands_rviz_topmap.launch standalone:=true topmap:=<name of map> db_path:=/home/administrator/db/ map:=/etc/opt/tmc/robot/conf.d/<map_dir>/map.yaml`
+2. Run: `roslaunch topological_rviz_tools strands_rviz_topmap.launch standalone:=true topmap:=<name of map> db_path:=/home/administrator/orion_ws/db/ map:=/etc/opt/tmc/robot/conf.d/<map_dir>/map.yaml`
 3. On the laptop locally, do:
 	* `hsrb_mode`
 	* `rviz -d `rospack find topological_rviz_tools`/conf/topological_rviz_tools.rviz`.
