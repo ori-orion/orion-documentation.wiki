@@ -51,6 +51,12 @@ pip install ontospy
 pip install imutils
 ```
 
+## Pytorch
+Our perception pipeline uses Pytorch to detect and classify objects.
+Follow the instructions on the [Pytorch website](https://pytorch.org/) to install the current stable version **using pip**. The command should look something like
+```
+pip3 install torch torchvision torchaudio
+```
 
 ## Caffe
 Caffe is a dependency of gpd. Ori-orion has its own version with a few fixes to meet more modern dependencies (eg OpenCV)
