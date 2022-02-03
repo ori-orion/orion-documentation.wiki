@@ -34,6 +34,11 @@ Sub-steps:
 ## Configure PS3 DualShock3 Controller button mappings
 TODO - add this step. See https://qa.hsr.io/en/question/2156/the-dualshock3-button-layout-on-the-development-pc-ubuntu-1804-differs-from-ubuntu-1604/
 
+## Set/Update the time on the HSR
+Because ROS messages and TFs are time-sensitive, the times on all connected computers need to agree. Thus, we need to set the time on the HSR after installing the new OS.
+
+TODO - add command
+
 ## Conclusion
 After completing these steps, the environment should be installed and configured and ready to use.
 
