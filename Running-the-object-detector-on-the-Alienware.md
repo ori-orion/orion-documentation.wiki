@@ -52,3 +52,10 @@ You may wish to set the `$ORION_WS` environment variable to something else if no
 * `source orion_ws/devel/setup.bash`
 * `source activate tf2`
 * `rosrun orion_recognition pose_tf_publisher_node.py`
+
+# Troubleshooting
+## pose_tf_publisher_node is not broadcasting tfs for detected objects
+### Clocks are not synchronised between HSR and Wired computer
+Because the pose_tf_publisher_node synchronises ROS messages originating from the HSR and the perception wired computer (from the rgbd sensor driver and the object detection node, respectively), the synchronisation will fail if both computers' clocks aren't synchronised. Synchronise both computers' clocks to an external NTP server to resolve this.
+
+TODO - add commands to sync clocks to ntp server
