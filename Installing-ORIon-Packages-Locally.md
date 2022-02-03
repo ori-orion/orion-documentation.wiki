@@ -123,10 +123,6 @@ catkin config --blacklist tmc_darknet hsrb_tk1_tutorials hsrb_darknet_tutorials 
 ```
 to stop them from being built by catkin.
 
-There are also a number of branches which have a `noetic` branch. If you are using Python3 and Noetic then you'll need to checkout to `noetic` on the following branches:
-```
-orion_recognition, orion_apps, orion_speech_recognition, orion_manipulation, mongodb_store, orion_task_level_planning, orion_hsr, strands_navigation_priv, orion_semantic_map
-```
 The following are the packages you need to install:
 ```
 git clone git@github.com:ori-orion/orion_hsr.git
@@ -148,6 +144,23 @@ git clone git@github.com:ori-orion/orion_docker.git
 git clone git@github.com:ori-orion/orion-documentation.git
 git clone git@github.com:ori-orion/mongodb_store.git
 git clone git@github.com:ori-orion/orion_simulation.git
+```
+
+There are also a number of branches which have a `noetic` branch. If you are using Python3 and Noetic then you'll need to checkout to `noetic` on the following branches:
+```
+orion_recognition, orion_apps, orion_speech_recognition, orion_manipulation, mongodb_store, orion_task_level_planning, orion_hsr, strands_navigation_priv, orion_semantic_map
+```
+To speed up the process, run the sequence of commands below from the `orion_ws/src` folder:
+```
+cd orion_recognition && git checkout noetic && cd ..
+cd orion_apps && git checkout noetic && cd ..
+cd orion_speech_recognition && git checkout noetic && cd ..
+cd orion_manipulation && git checkout noetic && cd ..
+cd mongodb_store && git checkout noetic && cd ..
+cd orion_task_level_planning && git checkout noetic && cd ..
+cd orion_hsr && git checkout noetic && cd ..
+cd strands_navigation_priv && git checkout noetic && cd ..
+cd orion_semantic_map && git checkout noetic && cd ..
 ```
 
 Depreciated packages (DO NOT INSTALL)(This list will be removed from this guide soon)
