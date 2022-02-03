@@ -66,7 +66,21 @@ export ROS_HOME=~/.ros
 alias sim_mode='export ROS_MASTER_URI=http://localhost:11311 export PS1="\[\033[44;1;37m\]<local>\[\033[0m\]\w$ "'
 alias hsrb_mode='export ROS_MASTER_URI=http://hsrb:11311 export PS1="\[\033[41;1;37m\]<hsrb>\[\033[0m\]\w$ "'
 ```
-4. Add the alias `hsrb` to the `/etc/hosts` file. You may need to add your machine to the HSR's hosts file too. The HSR's IP address in the ORI should be `192.168.94.121` but this may change. Check on the HSR to be sure.
+4. Add the alias `hsrb` to the `/etc/hosts` file. You may need to add your machine to the HSR's hosts file too. The HSR's IP address in the ORI should be `192.168.94.121` but this may change. Check on the HSR to be sure. An example hosts file is shown below:
+```
+127.0.0.1	localhost
+127.0.1.1	ori-Alienware-m17-R3
+
+# The following lines are desirable for IPv6 capable hosts
+::1     ip6-localhost ip6-loopback
+fe00::0 ip6-localnet
+ff00::0 ip6-mcastprefix
+ff02::1 ip6-allnodes
+ff02::2 ip6-allrouters
+
+
+192.168.94.121	hsrb
+```
 5. Launch an existing world to test that everything is working, e.g. 
 ```
 roslaunch hsrb_gazebo_launch hsrb_megaweb2015_world.launch
