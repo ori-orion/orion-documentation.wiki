@@ -1,5 +1,5 @@
 Requires:
-- torch, torchvision, cv_bridge (`sudo apt install ros-melodic-cv-bridge`), cv2 (`pip install opencv-python`), (Tensorflow?), [conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html)
+- torch, torchvision, cv_bridge (`sudo apt install ros-noetic-cv-bridge`), cv2 (`pip install opencv-python`)
 - `orion-recognition` to be on the `clarissa` branch (as of 07/06/21).
   - NOTE 03/02/2022: `noetic` is the current stable branch. Soon all repos will be on stable branches with names that indicate their targeted release of ros, eg `noetic`
 
