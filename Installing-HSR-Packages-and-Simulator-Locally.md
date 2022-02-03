@@ -91,3 +91,5 @@ Note that you need to click play on the Gazebo user-interface for the simulation
 Congratulations - you can now run the baseline HSR software and simulator!
 
 If you also want to run the ORIon custom code, you next need to complete the [installing ORIon packages locally guide](https://github.com/ori-orion/orion-documentation/wiki/Installing-ORIon-Packages-Locally).
+
+If you want to connect to the HSR, see the [Connecting to the HSR for Remote ROS page](https://github.com/ori-orion/orion-documentation/wiki/Connecting-to-the-HSR-for-Remote-ROS)
