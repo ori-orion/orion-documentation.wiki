@@ -11,6 +11,37 @@ This will allow you to run the HSR simulation, as well as run remote ROS with th
     * ```sudo apt-get update```
     * ```sudo apt-get install ros-noetic-tmc-desktop-full```  (this is the HSR ROS packages from Toyota Motor Corporation).
 
+If the final command fails, or the apt update command fails due to a tmc along the lines of:
+```
+Err:11 https://packages.hsr.io/tmc/ubuntu focal/main i386 Packages
+  File has unexpected size (520 != 747). Mirror sync in progress? [IP: 104.103.249.200 443]
+  Hashes of expected file:
+   - Filesize:747 [weak]
+   - SHA512:cdfd4b83b948353082a4a79d29a187b85d51e4b4e0f0e0bf19943f6baa9cc366c3170a86c19ce972dedc9aed858dce03a75cd686e4f140a40bf6b242a0841796
+   - SHA256:4f018372fd89f0a969e1d97f8f033de195f6b5d63d52728768a6e061db22441c
+   - SHA1:e11e4e53cda732536243c7172c463a3e815caeb6 [weak]
+   - MD5Sum:ceffe82afbcad6724066e0a07022e54a [weak]
+  Release file created at: Mon, 22 Nov 2021 04:59:38 +0000
+Fetched 16.0 kB in 5s (3,343 B/s)
+Reading package lists... Done
+E: Failed to fetch https://packages.hsr.io/tmc/ubuntu/dists/focal/main/binary-i386/Packages.bz2  File has unexpected size (520 != 747). Mirror sync in progress? [IP: 104.103.249.200 443]
+```
+then you need to apply the fix (from [here](https://qa.hsr.io/en/question/2598/apt-update-fails/)):
+
+> Into the file /etc/apt/sources.list.d/tmc.list, please put the following text:
+>
+> ```
+> deb [arch=amd64] https://hsr-user:jD3k4G2e@packages.hsr.io/ros/ubuntu focal main
+> deb [arch=amd64] https://hsr-user:jD3k4G2e@packages.hsr.io/tmc/ubuntu focal main multiverse
+> ```
+>
+> The file should only contain the above text.
+>
+> Then rerun the following:
+>
+> ```
+> sudo apt update
+> ```
 
 3. Add the lines below to your `~/.bashrc` file (use `sudo subl ~/.bashrc` or another text editor eg nano, vi, vim). Note that where this example has `eno1`, you will need to find the appropriate network interface for your device. You can use `netstat -i`  to list the network interfaces.
 
