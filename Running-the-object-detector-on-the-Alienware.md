@@ -1,5 +1,5 @@
 Requires:
-- torch, torchvision, cv_bridge (sudo apt install ros-melodic-cv-bridge), cv2 (pip install opencv-python), (Tensorflow?)
+- torch, torchvision, cv_bridge (`sudo apt install ros-melodic-cv-bridge`), cv2 (`pip install opencv-python`), (Tensorflow?), [conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html)
 - `conda install pytorch==1.2.0 torchvision==0.4.0 cudatoolkit=10.0 -c pytorch`
 - `orion-recognition` to be on the `clarissa` branch (as of 07/06/21).
 
