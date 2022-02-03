@@ -2,6 +2,18 @@
 
 This will allow you to run the ori-orion code on your computer.
 
+# Preparing your workspace
+First, you will create a catkin workspace for the orion packages. It is suggested you do this from your home directory:
+```
+cd ~
+mkdir orion_ws
+cd orion_ws
+```
+Make a `src` folder to contain the source files for the packages:
+```
+mkdir src
+```
+
 # Prerequisites
 This guide assumes you have completed the instructions here: [Installing HSR Packages Locally](Installing-HSR-Packages-and-Simulator-Locally).
 
@@ -102,17 +114,6 @@ git clone git@github.com:strands-project/fremen.git
 ```
 Then build with the rest of the orion_ws, later.
 
-# Preparing your workspace
-First, you will create a catkin workspace for the orion packages. It is suggested you do this from your home directory:
-```
-cd ~
-mkdir orion_ws
-cd orion_ws
-```
-Make a `src` folder to contain the source files for the packages:
-```
-mkdir src
-```
 # Downloading the packages
 TODO - replace with script to automate
 
