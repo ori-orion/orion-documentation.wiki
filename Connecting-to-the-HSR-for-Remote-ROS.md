@@ -27,8 +27,8 @@ If it is the first time you have added a key, use the -i option or you will get 
 If you make a mistake or the IP address has changed, you can remove the entries and re-add them
 
 ```
-ssh-keygen -f "/home/<user>/.ssh/known_hosts" -R 192.168.x.x
-ssh-keygen -f "/home/<user>/.ssh/known_hosts" -R hsrb
+ssh-keygen -f "/home/$USER/.ssh/known_hosts" -R 192.168.x.x
+ssh-keygen -f "/home/$USER/.ssh/known_hosts" -R hsrb
 ```
 
 And then re-run the ssh-copy command above.
