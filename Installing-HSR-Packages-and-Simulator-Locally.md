@@ -2,7 +2,7 @@
 This will allow you to run the HSR simulation, as well as run remote ROS with the HSR.
 
 1. Install ROS – currently `ros-noetic-desktop-full` - see https://wiki.ros.org/noetic/Installation/Ubuntu
-2. Add sources following the list of commands below:
+2. Add sources and install Toyota packages, following the list of commands below:
     * ```sudo sh -c 'echo "deb https://hsr-user:jD3k4G2e@packages.hsr.io/ros/ubuntu `lsb_release -cs` main" > /etc/apt/sources.list.d/tmc.list'```
     * ```sudo sh -c 'echo "deb https://hsr-user:jD3k4G2e@packages.hsr.io/tmc/ubuntu `lsb_release -cs` multiverse main" >> /etc/apt/sources.list.d/tmc.list'```
     * ```sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu-stable `lsb_release -cs` main" > /etc/apt/sources.list.d/gazebo-stable.list'```
