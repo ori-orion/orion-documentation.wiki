@@ -152,3 +152,11 @@ After completing these steps, the environment should be installed and configured
 
 # Test, Test, Test :hammer:
 Again, it is highly recommended that you verify correct functionality of all system components and robot behaviours after completing the install.
+
+List of components to test:
+- [Perception] - TODO - start_vision.tmux
+- [Manipulation] - TODO
+- [Speech](https://github.com/ori-orion/orion_speech_recognition/tree/master/orion_asr)
+  - talk_request_action Action Server
+  - speak_and_listen Action Server
+- [Open Day Demo] - TODO
