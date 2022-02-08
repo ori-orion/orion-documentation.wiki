@@ -96,7 +96,7 @@ This is located at `/etc/opt/tmc/robot/params.yaml` on the HSR, or at `${HOME}/.
   endeffector_control:
     axis/z: 4
     button: 5
-    hand_with_base_button: 7
+    hand_with_base_button: 7TOD
   endeffector_control_fast:
     axis/z: 4
     button: [5, 6]
@@ -155,7 +155,10 @@ Again, it is highly recommended that you verify correct functionality of all sys
 
 List of components to test:
 - [Perception] - TODO - start_vision.tmux
-- [Manipulation] - TODO
+- [Manipulation](https://github.com/ori-orion/orion_manipulation/)
+  - pick_up_object Action Server (requires Perception running, or TMC AR marker recogniser).
+  - give_object_to_operator Action Server (requires Speech WaitForConfirmation action server running).
+  - [Instructions for both](https://github.com/ori-orion/orion_manipulation/blob/noetic/README.md).
 - [Speech](https://github.com/ori-orion/orion_speech_recognition/tree/master/orion_asr)
   - talk_request_action Action Server
   - speak_and_listen Action Server
