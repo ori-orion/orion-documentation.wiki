@@ -12,6 +12,7 @@
 |Alienware m17 R3  | ST: FDHVN73 | With Benoit | 14/10/21 | |
 |Rotating Table | N/A | Ricardo's Desk, Rm G.02 Office, ORI   |19/10/21 | |
 | Fold out tent for building object models | N/A | **TO CHECK** | 10/06/21 | |
-| HSR Laptop Mount | N/A | **TO CHECK** | 10/06/21| |
-| HSR Object Box | N/A | **TO CHECK** | 19/10/21| |
-| DualShock 3 Controller | N/A | **TO CHECK** | 19/10/21| |
+| HSR Laptop Mount | N/A | Ground floor meeting room | 28/03/22| |
+| HSR Object Box | N/A | **TO CHECK** | 28/03/22| |
+| DualShock 4 Controller | N/A | With HSR | 29/03/22| |
+| ~~DualShock 3 Controller~~ Out of order | N/A | **TO CHECK** | 29/03/22| |
