@@ -23,6 +23,7 @@
 * Training & Learning
     * [[Learning ROS, Python and Linux]]
     * [[Sub-Team-Functionality: Past, Present and Future]]
+    * [[SMACH State Machine Register]]
 * Troubleshooting
     * [[Setting a Ubuntu Laptop so that it doesn't suspend when the lid is closed]]
 * Competitions
