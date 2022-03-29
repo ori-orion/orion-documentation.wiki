@@ -15,4 +15,4 @@
 | HSR Laptop Mount | N/A | Ground floor meeting room | 28/03/22| |
 | HSR Object Box | N/A | **TO CHECK** | 28/03/22| |
 | DualShock 4 Controller | N/A | With HSR | 29/03/22| |
-| ~~DualShock 3 Controller~~ Out of order | N/A | **TO CHECK** | 29/03/22| |
+| ~~DualShock 3 Controller~~ Out of order | N/A | Unknown | 29/03/22| |
