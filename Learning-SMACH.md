@@ -4,18 +4,29 @@ We use the [SMACH ROS Package](http://wiki.ros.org/smach/UseCase) to create stat
 > SMACH is a task-level architecture for rapidly creating complex robot behavior. At its core, SMACH is a ROS-independent Python library to build hierarchical state machines. SMACH is a new library that takes advantage of very old concepts in order to quickly create robust robot behavior with maintainable and modular code.
 
 # SMACH Documentation
-Located [here](http://wiki.ros.org/smach/Documentation)
+Located [here](http://wiki.ros.org/smach/Documentation).
 
 ## SMACH Viewer
 SMACH offers a visualisation tool for you to visualise the current status of your entire state machine and the user data associated with individual states.
 
 The official ROS Noetic release available via apt package does not work but you can clone directly from the upstream github repo, which does work, and build it in your workspace. See the `noetic-devel` branch of (https://github.com/InigoMoreno/executive_smach_visualization](https://github.com/InigoMoreno/executive_smach_visualization).
 
+Launch it by running
+```
+rosrun smach_viewer smach_viewer.py 
+```
+
+
 # Tutorials
 If you want to understand the different functionalities provided by SMACH and learn how to use them, there are a number of good explanations and code examples in the [tutorials](http://wiki.ros.org/smach/Tutorials)
 
 # Exercise
-A good practical test of your knowledge is described [here](http://wiki.ros.org/smach/UseCase)
+A good practical test of your knowledge is described [here](http://wiki.ros.org/smach/UseCase). In the exercise you will create a state machine to implement behaviours for two turtlesims to draw some shapes while reacting to each other.
+
+<img src="http://wiki.ros.org/smach/UseCase?action=AttachFile&do=get&target=uc05_ts.png" alt="" width="400"/>
+<br>
+<img src="http://wiki.ros.org/smach/UseCase?action=AttachFile&do=get&target=uc06.png" alt="" width="600"/>
+
 
 ### Solutions (Up to Step 8):
 ```
