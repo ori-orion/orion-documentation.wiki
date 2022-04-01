@@ -6,6 +6,11 @@ We use the [SMACH ROS Package](http://wiki.ros.org/smach/UseCase) to create stat
 # SMACH Documentation
 Located [here](http://wiki.ros.org/smach/Documentation)
 
+## SMACH Viewer
+SMACH offers a visualisation tool for you to visualise the current status of your entire state machine and the user data associated with individual states.
+
+The official ROS Noetic release available via apt package does not work but you can clone directly from the upstream github repo, which does work, and build it in your workspace. See the `noetic-devel` branch of (https://github.com/InigoMoreno/executive_smach_visualization](https://github.com/InigoMoreno/executive_smach_visualization).
+
 # Tutorials
 If you want to understand the different functionalities provided by SMACH and learn how to use them, there are a number of good explanations and code examples in the [tutorials](http://wiki.ros.org/smach/Tutorials)
 
