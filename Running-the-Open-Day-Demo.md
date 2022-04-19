@@ -18,9 +18,11 @@ ls -l
 The output should show that the `docker.hsrb.user` symlink points to `docker.hsrb.user.original` and NOT `docker.hsrb.user.engineering`.
 If this is not the case, update the symlink (from the `/etc/opt/tmc/robot/` dir):
 ```
-ln -sfn docker.hsrb.user.original docker.hsrb.user
+sudo ln -sfn docker.hsrb.user.original docker.hsrb.user
 ```
 Use `ls -l` to confirm the symlink is now set correctly.
+
+**Finally, you must restart the HSR for this change to come into effect!**
 
 ### Laptop
 1. Check that the time matches the time of the HSR, otherwise this will cause errors in multi-master ROS
