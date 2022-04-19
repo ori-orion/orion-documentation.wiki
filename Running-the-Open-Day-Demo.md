@@ -8,6 +8,23 @@ demo.
 * Potted plant should be fairly central in the robot's field of view.
 * Bottle should have upper AR marker visible (`ar_marker/151`).
 
+## Check HSR & Laptop Configurations
+### HSR
+1. Check the `/etc/opt/tmc/robot/docker.hsrb.user` symlink points to `docker.hsrb.user.original`
+```
+cd /etc/opt/tmc/robot
+ls -l
+```
+The output should show that the `docker.hsrb.user` symlink points to `docker.hsrb.user.original` and NOT `docker.hsrb.user.engineering`.
+If this is not the case, update the symlink (from the `/etc/opt/tmc/robot/` dir):
+```
+ln -sfn docker.hsrb.user.original docker.hsrb.user
+```
+Use `ls -l` to confirm the symlink is now set correctly.
+
+### Laptop
+1. Check that the time matches the time of the HSR, otherwise this will cause errors in multi-master ROS
+
 ## Steps to run the demo
 1. Start up the vision system on the Alienware: [[Running the object detector on the Alienware]]
 1. On the laptop (not the Alienware if it is mounted to the HSR), open a terminal and type `hsrb_mode`.
