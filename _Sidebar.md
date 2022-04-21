@@ -27,6 +27,7 @@
     * [[SMACH State Machine Register]]
 * Troubleshooting
     * [[Setting a Ubuntu Laptop so that it doesn't suspend when the lid is closed]]
+    * [[HSR Wireless Networking Issues]]
 * Competitions
     * [[Competition Manuals]]
     * [[Writing Team Description Papers]]
