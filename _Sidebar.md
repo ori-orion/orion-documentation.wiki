@@ -12,6 +12,7 @@
     * [[Running the object detector on the Alienware]]
     * [[Run the Open Day Demo in Gazebo Simulation]]
     * [[Manipulation Setup]]
+    * [[Notes for setting up with Windows Subsystem for Linux]]
     * [[Using the Alienware with a wired connection while still enabling internet access]]
     * [[Run RViz with HSR Configuration]]
     * [[Using the HSR with Matlab]]
