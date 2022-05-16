@@ -1,5 +1,12 @@
+# Robot hardware and software information 
 
-# Robot hardware and software information (before upgrade to Noetic):
+## Current Software Versions
+Ubuntu: 20.04
+ROS: Noetic
+Python: Python 3.8.10
+PyTorch: <>
+
+## Before upgrade to Noetic
 Output of `$ cat /etc/opt/tmc/robot/version` :
 ```
 RELEASE_VERSION=20.10.01
