@@ -14,6 +14,32 @@ Make a `src` folder to contain the source files for the packages:
 mkdir src
 ```
 
+## (*Optional) Using Virtualenv with ROS
+When using python packages, it is best practice to install these in a virtual environment rather than directly installing it onto your system python. This is because different software could be depend on different versions of the same package, so managing dependencies can become a headache if you do not isolate these dependencies from one another. 
+
+Typically, `conda` is the go-to solution. However, many of the ROS-related python packages are installed via `apt`, and using `conda` alongside these system-wide installed packages proved to be difficult. 
+
+We could use `virtualenvwrapper` (a wrapper around `virtualenv` which allows us to use shortcut commands) to create a virtual environment with the option `--system-site-packages` which will allow the virtual environment to still access system-wide packages.
+
+```
+pip install virtualenvwrapper
+```
+
+Then, open `~/.bashrc` with your favourite editor and write
+
+```
+export WORKON_HOME=$HOME/.virtualenvs
+export PROJECT_HOME=$HOME/devel
+export VIRTUALENVWRAPPER_PYTHON='/usr/bin/python3'
+source ~/.local/bin/virtualenvwrapper.sh
+```
+
+Close this, source the file by `source ~/.bashrc` and create the venv with the following:
+```
+mkvirtualenv robocup --system-site-packages
+```
+Now, whenever you want to use the virtualenv, `workon robocup` will open the venv and `deactivate` will close the venv. 
+
 # Prerequisites
 This guide assumes you have completed the instructions here: [Installing HSR Packages Locally](Installing-HSR-Packages-and-Simulator-Locally).
 
