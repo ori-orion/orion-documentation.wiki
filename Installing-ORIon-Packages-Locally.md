@@ -25,7 +25,7 @@ We could use `virtualenvwrapper` (a wrapper around `virtualenv` which allows us 
 pip install virtualenvwrapper
 ```
 
-Then, open `~/.bashrc` with your favourite editor and write
+Then, open `~/.bashrc` with your favourite editor and add
 
 ```
 export WORKON_HOME=$HOME/.virtualenvs
