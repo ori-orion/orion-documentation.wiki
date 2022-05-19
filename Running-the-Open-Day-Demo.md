@@ -45,5 +45,13 @@ the emergency stop, you will need to re-localise!
 window `5`!
 11. `CTRL+b`, then `d` detaches from the current TMUX session.
 
+## SMACH State Machine Visualisation
+**NEW IN `noetic-smach-refactor` BRANCH, COMING TO `noetic` SOON!**
+
+You can visualise the state of the SMACH state machine, once launched in the steps above, using the `smach_viewer` node from the `smach_viewer` ROS package (see [here](http://wiki.ros.org/smach_viewer)). This allows you to also inspect any custom state variables in the `user_data` dictionary used by each state.
+```
+rosrun smach_viewer smach_viewer.py
+```
+
 ## Keeping an eye on power levels
 Subscribe to `/laptop_battery_check` to keep an eye on the Alienware's quickly depleting power levels.
