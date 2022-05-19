@@ -15,7 +15,7 @@ mkdir src
 ```
 
 ## (*Optional) Using Virtualenv with ROS
-When using python packages, it is best practice to install these in a virtual environment rather than directly installing it onto your system python. This is because different software could be depend on different versions of the same package, so managing dependencies can become a headache if you do not isolate these dependencies from one another. 
+When using python packages, it is good practice to install these in a virtual environment rather than directly installing it onto your system python. This is because different software could be depend on different versions of the same package, so managing dependencies can become a headache if you do not isolate these dependencies from one another. 
 
 Typically, `conda` is the go-to solution. However, many of the ROS-related python packages are installed via `apt`, and using `conda` alongside these system-wide installed packages proved to be difficult. 
 
@@ -40,6 +40,8 @@ mkvirtualenv robocup --system-site-packages
 ```
 Now, whenever you want to use the virtualenv, `workon robocup` will open the venv and `deactivate` will close the venv. 
 
+At the moment, no virtual env is used on the HSR, but using this during the developmental stage of python-heavy packages (e.g. speech and perception) is recommended.
+
 # Prerequisites
 This guide assumes you have completed the instructions here: [Installing HSR Packages Locally](Installing-HSR-Packages-and-Simulator-Locally).
 
@@ -62,8 +64,8 @@ pip install nltk
 pip install SpeechRecognition
 pip install python-Levenshtein
 sudo apt install portaudio19-dev python3-pyaudio
-pip install logmmse
 sudo apt-get install python3-sphinx
+pip install spacy vosk sounddevice
 ```
 
 **Semantic mapping dependencies**
@@ -235,16 +237,8 @@ sudo apt install python3-catkin-tools python3-osrf-pycommon
 ```
 
 # A few more workspace set-up tasks
-## Speech recognition tmp folder
-The speech server saves .wav files to a temporary folder named `tmp`. You need to create one because it won't make one itself, and it will crash if the folder is absent.
-
-From the `orion_ws` root folder:
-```
-mkdir src/orion_speech_recognition/orion_asr/src/tmp
-```
-
 ## Install nltk resources
-The speech recognition package requires some additional nltk resources to be downloaded onto your computer. Run the script below to download and install them. Note that you only need to do this once. Also note that this script is currently only available on the `noetic` branch until merged into `master`.
+The speech recognition package requires some additional nltk resources to be downloaded onto your computer. Run the script below to download and install them. Note that you only need to do this once. 
 ```
 python3 src/orion_speech_recognition/orion_asr/scripts/download_nltk_resources.py
 ```
