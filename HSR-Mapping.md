@@ -1,10 +1,13 @@
-# HSR mapping
+# Occupancy map
 
-## Creating Occupancy Map
-SSH into the HSR and run the following commands:
+This is the "bitmap" occupancy map that the robot uses to localise.
+
+## Creating a new occupancy map
+
+SSH into the HSR and run the following commands (tmux recommended):
 1. `source /opt/ros/noetic/setup.bash`
 2. `rosnode kill /pose_integrator`
-3. Run one of the following:
+3. Run one of the following (gmapping is recommended over hector_mapping):
     * `rosrun hector_mapping hector_mapping _map_size:=2048 _map_resolution:=0.05 _pub_map_odom_transform:=true _scan_topic:=/hsrb/base_scan _use_tf_scan_transformation:=false _map_update_angle_thresh:=2.0 _map_update_distance_thresh:=0.10 _scan_subscriber_queue_size:=1 _update_factor_free:=0.39 _update_factor_occupied:=0.85 _base_frame:=base_range_sensor_link`
     * Alternatively (and recommended): `rosrun  gmapping slam_gmapping scan:=/hsrb/base_scan`
 4. `On your laptop, do the following:
@@ -19,38 +22,112 @@ SSH into the HSR and run the following commands:
 9. Crop the map using either `rosrun topological_utils crop_map.py map.yaml` or `rosrun map_server crop_map map.yaml`. This creates `cropped.yaml` and `cropped.pgm`.
 10. In `cropped.yaml`, change the reference to `cropped.pgm` to `map.pgm`.
 11. Move `cropped.pgm` and `cropped.yaml` to the directory we created in `/etc`, renaming them `map.pgm` and `map.yaml` in the process. Important: They MUST be called `map.pgm` and `map.yaml`.
-12. Go to `/etc/opt/tmc/robot/docker.hsrb.user` and set `MAP_PATH` to: `MAP_PATH=/etc/opt/tmc/robot/conf.d/<new_directory>`.
-13. Run `sudo systemctl restart docker.hsrb.robot.service`
-14. Restart the robot's computer and the map should appear when you run rviz.
+
+## Switching map
+
+1. Go to `/etc/opt/tmc/robot/docker.hsrb.user` and set `MAP_PATH` to: `MAP_PATH=/etc/opt/tmc/robot/conf.d/<directory_of_map>`.
+2. Run `sudo systemctl restart docker.hsrb.robot.service`
+3. Restart the robot's computer and the map should appear when you run rviz.
 
 
-## Create Topological Map:
 
-1. To ensure the robot updates its map information, you may want to press its emergency stop button to stop/start all the nodes again.
-2. SSH into HSR and run the following command: `roslaunch mongodb_store mongodb_store.launch db_path:=/home/administrator/orion_ws/db`.
-3. SSH into HSR in another terminal and run the command: `rosrun topological_utils insert_empty_map.py name_of_topological_map` (This will have inserted an empty map into the mongo database).
+# Topological Mapping
 
-## Edit the Topological Map:
+For our use case, a 2D topological map is composed of _nodes_ (2D locations with an _influence zone_ around them) and bidirectional _edges_ connecting the nodes.
+By default, the HSR uses the default movebase action to traverse edges. It is possible to override this for specific edges - for example, telling it to use a specific traversal mode that opens a door in the way of the edge.
 
-1. Kill any mongo/topological_navigation instances already running.
-2. Run: `roslaunch topological_rviz_tools strands_rviz_topmap.launch standalone:=true topmap:=<name of map> db_path:=/home/administrator/orion_ws/db/ map:=/etc/opt/tmc/robot/conf.d/<map_dir>/map.yaml`
-3. On the laptop locally, do:
-	* `hsrb_mode`
-	* `rviz -d `rospack find topological_rviz_tools`/conf/topological_rviz_tools.rviz`.
-4. You can now add nodes in rviz and make edges between them.
-	* Add some nodes. They can be rotated by clicking and moving on the blue circle around the node. 
-	* Delete the temp node once some nodes have been added.
-	* Make sure to rotate a node once you add it or it won't be added correctly.
-	* Add edges between your nodes.
-	* Set the action correctly on the edges. If an edge doesn't go through a door, set the action to `move_base/move`, if it does, set it to `door_open_and_move_base`. 
-5. Try running everything as per usual, making sure to change your map name when starting topological navigation.
-6. You will also have to run: `rosrun orion_door_pass door_open_and_move_base.py`.
-7. If the map doesn't show up properly in rviz after doing all of this, you may want to completely restart the robot, and then try again.
+* If you previously updated the occupancy map, ensure the correct occupancy map is appearing in RViz (see previous section).
+* In-depth instructions are given at:
+    * https://github.com/ori-orion/orion_global_2d_topological_navigation
+    * https://github.com/ori-orion/orion_ori_topological_navigation
 
-## Add labels to nodes on the topological map:
 
-This would be necessary if you wanted to label nodes with rooms for example (e.g. kitchen). Do the following:
+## Creating/editing a topological map (quick-start)
 
-1. To set the labels: `rosservice call /topological_map_manager/add_tag_to_node "tag: 'Kitchen' node: - 'WayPoint3'"`
+* [In-depth map creation instructions](https://github.com/ori-orion/orion_global_2d_topological_navigation)
+* Other than saving the map, run these nodes on your machine not the robot.
 
-2. To get the nodes with a particular label: `rosservice call /topological_map_manager/get_tagged_nodes "tag: 'Kitchen'"`
+### 1. Create or open an existing topological map:
+
+  * Option a) Create new map with name `<name_of_map>`: `roslaunch global_2d_topological_navigation create_map.launch map_name:=<name_of_map>`
+
+  * Option b) Open existing map at path `/path/to/topo_map.yaml`: `roslaunch global_2d_topological_navigation create_map_3d.launch map:=/path/to/topo_map.yaml`
+
+### 2. Adding nodes/edges to map:
+
+  * To **add a node with RViz**, use the "Topmap Node" tool button at the top.
+    * Nodes can be rotated by clicking and moving on the blue circle around the node.
+    * Nodes can be moved by clicking and dragging the centre
+
+  * To **add a node at the robot's current pose**:
+    * Note that if you hit tab after the service path, it will autocomplete the empty argument string.
+
+```
+rosservice call /global_2d_overlay_node/add_node_at_robot_position "node:
+  node_id: ''
+  edge_ids:
+  - ''
+  tags:
+  - ''"
+```  
+
+  * To **add an edge with RViz**, use the "Topmap Edge" tool button at the top.
+    * Click on one node, then another node to connect them with an edge.
+
+### 3. Save map to disk:
+* Carry this out on a terminal on the robot, or manually copy over the .yaml map file after saving it locally.
+* Save map to path </path/to/topo_map.yaml>: `rosservice call /topological_map/save_map_and_overlays /path/to/topo_map.yaml`
+* Once finished creating/editing map, stop the topological map nodes started by the launchfile.
+
+
+## Running topological navigation on the robot
+
+* Run these nodes on the robot, tmux recommended.
+  * Topological map nodes: `roslaunch global_2d_topological_navigation map.launch map:=/path/to/topo_map.yaml`
+  * Topological navigation: `roslaunch global_2d_topological_navigation navigation.launch`
+  * Default edge traversal: `rosrun global_2d_topological_navigation move_base_topological_edge_traversal_node.py`
+
+* To view topological nodes in RViz, add the topological interactive markers visualisation by topic.
+
+* Verify that the robot is localised to a topological node:
+  * `rostopic echo -n 1  /topological_location`
+  * If the HSR is in the influence zone of a topological node, the node should change colour in RViz.
+
+* Command the robot to go to a node, e.g. Node5:
+  * Command line: `rosrun ori_topological_navigation traverse_to_node_client.py Node5`
+  * RViz: click on the node's interactive marker and select "go to node".
+
+
+## Integrating topological navigation:
+
+The interfaces to topological navigation are detailed in the READMEs linked above.
+
+### Labels for topological nodes:
+
+This would be necessary if you wanted to label nodes with rooms for example (e.g. kitchen).
+Note that currently these are merely printed in the standard output of the 2D overlay node, not returned as the service response.
+
+#### To add tag Kitchen to Node2:
+
+```
+rosservice call /topological_map/add_tag "graph_ids:
+- Node2
+tags:
+- Kitchen"
+```
+
+#### List all tags:
+```
+rosservice call /topological_map/list_tag "graph_ids:
+- ''
+tags:
+- ''"
+```
+
+#### Only list nodes with the tag "Kitchen":
+```
+rosservice call /topological_map/[add,list,delete]_tag "graph_ids:
+- ''
+tags:
+- Kitchen"
+```
