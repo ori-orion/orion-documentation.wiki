@@ -169,7 +169,7 @@ git clone git@github.com:ori-orion/orion_actions.git
 git clone git@github.com:ori-orion/openni2_camera.git
 git clone git@github.com:ori-orion/rgbd_launch.git
 git clone git@github.com:ori-orion/gpd.git
-git clone git@github.com:ori-orion/strands_executive.git
+git clone git@github.com:ori-orion/orion_topological.git
 git clone git@github.com:ori-orion/orion_apps.git
 git clone git@github.com:ori-orion/orion_docker.git
 git clone git@github.com:ori-orion/orion-documentation.git
@@ -200,6 +200,7 @@ git clone git@github.com:ori-orion/orion_behaviours.git
 git clone git@github.com:ori-orion/tmc_darknet.git
 git clone git@github.com:ori-orion/hsrb_tk1_tutorials.git
 git clone git@github.com:ori-orion/moveit_grasps.git
+git clone git@github.com:ori-orion/strands_executive.git
 ```
 
 Note the following have been omitted:
