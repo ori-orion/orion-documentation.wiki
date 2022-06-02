@@ -51,7 +51,7 @@ By default, the HSR uses the default movebase action to traverse edges. It is po
 
   * Option a) Create new map with name `<name_of_map>`: `roslaunch global_2d_topological_navigation create_map.launch map_name:=<name_of_map>`
 
-  * Option b) Open existing map at path `/path/to/topo_map.yaml`: `roslaunch global_2d_topological_navigation create_map_3d.launch map:=/path/to/topo_map.yaml`
+  * Option b) Open existing map at path `/path/to/topo_map.yaml`: `roslaunch global_2d_topological_navigation create_map.launch map:=/path/to/topo_map.yaml`
 
 ### 2. Adding nodes/edges to map:
 
