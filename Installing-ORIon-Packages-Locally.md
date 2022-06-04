@@ -175,6 +175,7 @@ git clone git@github.com:ori-orion/orion_docker.git
 git clone git@github.com:ori-orion/orion-documentation.git
 git clone git@github.com:ori-orion/mongodb_store.git
 git clone git@github.com:ori-orion/orion_simulation.git
+git clone git@github.com:ori-orion/ebbhrd_msgs.git
 ```
 
 There are also a number of branches which have a `noetic` branch. If you are using Python3 and Noetic then you'll need to checkout to `noetic` on the following branches:
