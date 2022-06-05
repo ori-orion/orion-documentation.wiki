@@ -74,6 +74,7 @@ pip install ontospy
 **Manipulation dependencies**
 ```
 pip install imutils
+sudo apt install ros-noetic-octomap
 ```
 
 ## Pytorch
