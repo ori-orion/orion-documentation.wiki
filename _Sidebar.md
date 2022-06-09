@@ -18,6 +18,7 @@
     * [[Using the HSR with Matlab]]
     * [[Upgrading HSR OS and Software]]
     * [[Updating HSR Software]]
+    * [[Shipping the HSR]]
 * Equipment
     * [[ORIon Equipment Locations]]
     * [[HSRB #72-Hardware and Software Version History]]
