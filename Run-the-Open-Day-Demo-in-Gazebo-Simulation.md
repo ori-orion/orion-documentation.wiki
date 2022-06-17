@@ -62,12 +62,11 @@ See the [Running the Object Detector Wiki Page](https://github.com/ori-orion/ori
 
 Basically, you just need to run the following:
 ```
-rosrun orion_recognition start_vision.tmux
+rosrun orion_recognition start_vision.tmux 1
 ```
+The 1 argument tells the tmux script to use `sim_mode` and thus use the simulator rather than the robot.
 
 After a brief delay, you should see images from the RGB-D camera, with the detected object bounding boxes.
-
-TODO - there are some workspace sourcing commands in the `start_vision.tmux` script that need to be updated to work with the local computer rather than on the Alienware and/or HSR robot.
 
 ## Launch the Open Day Demo 
 ### Setting parameters
