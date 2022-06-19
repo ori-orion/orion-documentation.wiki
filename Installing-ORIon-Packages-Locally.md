@@ -46,10 +46,7 @@ At the moment, no virtual env is used on the HSR, but using this during the deve
 This guide assumes you have completed the instructions here: [Installing HSR Packages Locally](Installing-HSR-Packages-and-Simulator-Locally).
 
 Other software dependencies
-For STRANDS
-```
-sudo apt-get install python3-pymongo mongodb mongodb-dev
-```
+
 **TMUX**
 ```
 sudo apt-get install tmux
