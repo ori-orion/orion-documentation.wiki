@@ -224,12 +224,6 @@ python3 src/orion_speech_recognition/orion_asr/scripts/download_nltk_resources.p
 # do this once, when you first set up your environment
 cd ~/orion_ws
 mkdir db
-
-# do this every time you launch a new roscore - the ros param server clears everything on roscore shutdown
-rosparam set mongodb_port 62345
-rosparam set mongodb_host <host_name_of_pc_running_mongodb_server>  # note that if using multiple machines, 'localhost' is no good
-
-rosrun mongodb_store mongodb_server.py
 ```
 
 # Running
