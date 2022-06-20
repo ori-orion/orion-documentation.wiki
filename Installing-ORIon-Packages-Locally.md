@@ -155,7 +155,6 @@ git clone --recurse-submodules git@github.com:ori-orion/orion_topological.git
 git clone git@github.com:ori-orion/orion_apps.git
 git clone git@github.com:ori-orion/orion_docker.git
 git clone git@github.com:ori-orion/orion-documentation.git
-git clone --recurse-submodules git@github.com:ori-orion/orion_topological.git
 git clone git@github.com:ori-orion/orion_simulation.git
 ```
 
