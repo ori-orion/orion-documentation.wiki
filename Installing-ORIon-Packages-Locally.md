@@ -155,20 +155,19 @@ git clone --recurse-submodules git@github.com:ori-orion/orion_topological.git
 git clone git@github.com:ori-orion/orion_apps.git
 git clone git@github.com:ori-orion/orion_docker.git
 git clone git@github.com:ori-orion/orion-documentation.git
-git clone git@github.com:ori-orion/mongodb_store.git
+git clone --recurse-submodules git@github.com:ori-orion/orion_topological.git
 git clone git@github.com:ori-orion/orion_simulation.git
 ```
 
 There are also a number of branches which have a `noetic` branch. If you are using Python3 and Noetic then you'll need to checkout to `noetic` on the following branches:
 ```
-orion_recognition, orion_apps, orion_manipulation, mongodb_store, orion_task_level_planning, orion_hsr, orion_semantic_map
+orion_recognition, orion_apps, orion_manipulation, orion_task_level_planning, orion_hsr, orion_semantic_map
 ```
 To speed up the process, run the sequence of commands below from the `orion_ws/src` folder:
 ```
 cd orion_recognition && git checkout noetic && cd ..
 cd orion_apps && git checkout noetic && cd ..
 cd orion_manipulation && git checkout noetic && cd ..
-cd mongodb_store && git checkout noetic && cd ..
 cd orion_task_level_planning && git checkout noetic && cd ..
 cd orion_hsr && git checkout noetic && cd ..
 cd orion_semantic_map && git checkout noetic && cd ..
