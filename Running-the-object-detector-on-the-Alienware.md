@@ -1,10 +1,14 @@
 Requires:
 - torch, torchvision, cv_bridge (`sudo apt install ros-noetic-cv-bridge`), cv2 (`pip install opencv-python`)
-- `orion-recognition` to be on the `clarissa` branch (as of 07/06/21).
-  - NOTE 03/02/2022: `noetic` is the current stable branch. Soon all repos will be on stable branches with names that indicate their targeted release of ros, eg `noetic`
+- `orion-recognition` to be on the `noetic` branch, which is the current stable branch. All repos should be on stable branches with names that indicate their targeted release of ros, eg `noetic`.
 
-# Option 1: The quick way
+# Option 1: TMUX launch script (The quick way)
+## A) Running on the HSR
 Run `rosrun orion_recognition start_vision.tmux`. 
+
+## B) Running in Gazebo simulation with a local roscore instance
+Run `rosrun orion_recognition start_vision.tmux 1`. 
+The `1` is an optional launch argument that tells the tmux script to run in simulation using a local roscore.
 
 This starts the vision system running, but this may take a minute or two.
 
