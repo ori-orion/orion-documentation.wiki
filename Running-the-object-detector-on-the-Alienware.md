@@ -3,6 +3,10 @@ Requires:
 - `orion-recognition` to be on the `noetic` branch, which is the current stable branch. All repos should be on stable branches with names that indicate their targeted release of ros, eg `noetic`.
 
 # Option 1: TMUX launch script (The quick way)
+This starts the vision system running, but this may take a minute or two.
+
+You may wish to set the `$ORION_WS` environment variable to something else if not running on the Alienware.
+
 ## A) Running on the HSR
 Run `rosrun orion_recognition start_vision.tmux`. 
 
@@ -10,9 +14,12 @@ Run `rosrun orion_recognition start_vision.tmux`.
 Run `rosrun orion_recognition start_vision.tmux 1`. 
 The `1` is an optional launch argument that tells the tmux script to run in simulation using a local roscore.
 
-This starts the vision system running, but this may take a minute or two.
+## Both A) and B)
+Attach to the TMUX session by running: `tmux a`
 
-You may wish to set the `$ORION_WS` environment variable to something else if not running on the Alienware.
+To disconnect: `ctr+b d`
+
+To kill the tmux server: `tmux kill-server`
 
 ## (Optional) Visualise bounding boxes
 * Attach to the tmux session: `tmux a`.
