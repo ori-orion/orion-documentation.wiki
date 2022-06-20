@@ -46,7 +46,7 @@ window `5`!
 11. `CTRL+b`, then `d` detaches from the current TMUX session.
 
 ## SMACH State Machine Visualisation
-**NEW IN `noetic-smach-refactor` BRANCH, COMING TO `noetic` SOON!**
+**NEW IN `noetic` BRANCH!**
 
 You can visualise the state of the SMACH state machine, once launched in the steps above, using the `smach_viewer` node from the `smach_viewer` ROS package (see [here](http://wiki.ros.org/smach_viewer)). This allows you to also inspect any custom state variables in the `user_data` dictionary used by each state.
 ```
