@@ -39,6 +39,7 @@ the emergency stop, you will need to re-localise!
 the emergency stop, you will need to re-localise! 
 4. In a new window, type `ssh administrator@hsrb` (password is `password`).
 5. Now run `rosrun orion_hsr_bringup open_day_start.tmux`. If you need to stop the tmux session at any point, call `tmux kill-server`.
+> To run this in simulation, run `rosrun orion_hsr_bringup open_day_start.tmux 1` instead.
 6. Run `tmux a` and scroll through windows `0`-`4` to check there aren't any errors being thrown.
 9. When ready to run the demo, in window `5` run `rosrun state_machines open_day_demo.py`. This will start the demo.
 10. If everything is successful, to run again, you will only need to rerun the `open_day_demo.py` script in
