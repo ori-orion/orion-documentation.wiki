@@ -128,22 +128,6 @@ make
 sudo make install
 ```
 
-## strands_apps
-strands_apps is a dependency of emergency_behaviours.
-From orion_ws/src/
-```
-git clone git@github.com:strands-project/strands_apps.git
-```
-Then build with the rest of the orion_ws, later.
-
-## fremen_server
-fremen_server is a dependency of strands_navigation_priv.
-From orion_ws/src/
-```
-git clone git@github.com:strands-project/fremen.git
-```
-Then build with the rest of the orion_ws, later.
-
 # Downloading the packages
 TODO - replace with script to automate
 
@@ -159,7 +143,6 @@ git clone git@github.com:ori-orion/orion_hsr.git
 git clone git@github.com:ori-orion/orion_speech_recognition.git
 git clone git@github.com:ori-orion/orion_manipulation.git
 git clone git@github.com:ori-orion/orion_semantic_map.git
-git clone git@github.com:ori-orion/strands_navigation_priv.git
 git clone git@github.com:ori-orion/orion_tdp.git
 git clone git@github.com:ori-orion/orion_hsrb_manual.git
 git clone git@github.com:ori-orion/orion_recognition.git
@@ -178,7 +161,7 @@ git clone git@github.com:ori-orion/orion_simulation.git
 
 There are also a number of branches which have a `noetic` branch. If you are using Python3 and Noetic then you'll need to checkout to `noetic` on the following branches:
 ```
-orion_recognition, orion_apps, orion_manipulation, mongodb_store, orion_task_level_planning, orion_hsr, strands_navigation_priv, orion_semantic_map
+orion_recognition, orion_apps, orion_manipulation, mongodb_store, orion_task_level_planning, orion_hsr, orion_semantic_map
 ```
 To speed up the process, run the sequence of commands below from the `orion_ws/src` folder:
 ```
@@ -188,7 +171,6 @@ cd orion_manipulation && git checkout noetic && cd ..
 cd mongodb_store && git checkout noetic && cd ..
 cd orion_task_level_planning && git checkout noetic && cd ..
 cd orion_hsr && git checkout noetic && cd ..
-cd strands_navigation_priv && git checkout noetic && cd ..
 cd orion_semantic_map && git checkout noetic && cd ..
 ```
 
@@ -199,11 +181,9 @@ git clone git@github.com:ori-orion/orion_behaviours.git
 git clone git@github.com:ori-orion/tmc_darknet.git
 git clone git@github.com:ori-orion/hsrb_tk1_tutorials.git
 git clone git@github.com:ori-orion/moveit_grasps.git
-git clone git@github.com:ori-orion/strands_executive.git
 ```
 
 Note the following have been omitted:
-* ori-orion/strands_navigation (possible duplicate package, see [here](https://github.com/orgs/ori-orion/projects/1#card-68519765))
 * ori-orion/hsrb_samples (build issue, see [here](https://github.com/ori-orion/hsrb_samples/issues/1#issue-993342573))
 * ori-orion/tmc_darknet_ros (our version is deprecated, so just use the one provided in the Toyota ROS Noetic install. See this [Project Card](https://github.com/orgs/ori-orion/projects/1#card-75356629)). The three packages are also blacklisted in catkin config.
 
