@@ -8,8 +8,8 @@
 |RealSense D435i  |	042222070442   |See https://wiki.oxfordrobots.com/display/admininfo/Sensors+and+Embedded+PCs+Listing   |10/06/21   |   |
 | Asus Xtion Pro Live | **TO CHECK** | With Matt Budd | 10/06/21 | |
 |Alienware i7 R5   | 27P4VN2   | Ricardo's Desk, Rm G.02 Office, ORI   |19/10/21   |   |
-|Alienware m17 R3  | ST: CTVVN73; EX: 27928451631; EngSci asset code: 28453 | With Mark Finean | 10/06/21 | |
-|Alienware m17 R3  | ST: FDHVN73; EX: 33467825199; EngSci asset code: 28542 | With Ricardo or Benoit or Team ORIon members | 14/10/21 | |
+|Alienware m17 R3  | ST: CTVVN73; EX: 27928451631; EngSci asset code: 28453 | Mark Finean dropped off into random ORI office | 26/06/21 | |
+|Alienware m17 R3 (perception laptop)  | ST: FDHVN73; EX: 33467825199; EngSci asset code: 28542 | With Ricardo or Benoit or Team ORIon members | 14/10/21 | |
 |Rotating Table | N/A | Ricardo's Desk, Rm G.02 Office, ORI   |19/10/21 | |
 | Fold out tent for building object models | N/A | **TO CHECK** | 10/06/21 | |
 | HSR Laptop Mount | N/A | Ground floor meeting room | 28/03/22| |
