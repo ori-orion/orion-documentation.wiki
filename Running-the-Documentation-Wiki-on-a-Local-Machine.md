@@ -1,3 +1,6 @@
+# Running the Wiki Locally
+GitHub Wikis are managed as stand-alone repos. Thus, you can clone the ORIon documentation wiki to your own machine and run it offline without any internet connection! This guide shows how you can set it up on your machine.
+
 # Clone the ORIon Documentation Repo Wiki
 `git clone https://github.com/ori-orion/orion-documentation.wiki.git`
 
@@ -16,4 +19,4 @@ If authentication fails, you may need to generate and configure your [GitHub Per
 The menu bar doesn't work but you can search for pages via the top search bar
 
 # Keeping Up To Date
-The Wiki is contained in a repo. Thus, any changes made to the remote GitHub server will only be sync'd to your machine locally if you do the usual git fetch and git pull operations.
+The Wiki is contained in a repo. Thus, any changes made to the remote GitHub server will only be sync'd to your machine locally if you do the usual `git fetch` and `git pull` operations.
