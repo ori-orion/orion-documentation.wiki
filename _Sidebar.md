@@ -2,6 +2,7 @@
 * Project Workflow
     * [[Job and Issue Tracking System]]
 * How To
+    * [[Running the Documentation Wiki on a Local Machine]]
     * [[Installing HSR Packages and Simulator Locally]]
     * [[Installing ORIon Packages Locally]]
     * [[Connecting to the HSR for Remote ROS]]
