@@ -14,3 +14,6 @@ If authentication fails, you may need to generate and configure your [GitHub Per
 3. Open http://localhost:4567 in your browser
 
 The menu bar doesn't work but you can search for pages via the top search bar
+
+# Keeping Up To Date
+The Wiki is contained in a repo. Thus, any changes made to the remote GitHub server will only be sync'd to your machine locally if you do the usual git fetch and git pull operations.
