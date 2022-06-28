@@ -13,6 +13,6 @@
 |Rotating Table | N/A | Ricardo's Desk, Rm G.02 Office, ORI   |19/10/21 | |
 | Fold out tent for building object models | N/A | **TO CHECK** | 10/06/21 | |
 | HSR Laptop Mount | N/A | Ground floor meeting room | 28/03/22| |
-| HSR Object Box | N/A | In BATLAB | 28/03/22| |
+| HSR Object Box | N/A | Under Ricardo's Desk | 28/06/22| |
 | DualShock 4 Controller | N/A | With HSR | 29/03/22| |
 | ~~DualShock 3 Controller~~ Out of order | N/A | Unknown | 29/03/22| |
