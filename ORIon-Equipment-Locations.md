@@ -17,3 +17,4 @@
 | DualShock 4 Controller | N/A | With HSR | 29/03/22| |
 | ~~DualShock 3 Controller~~ Out of order | N/A | Unknown | 29/03/22| |
 | TP-Link 4G+ Cat6 AC1200 Wireless Dual Band Gigabit Router (Model: Archer MR600(EU)) | S/N: 22192L8001347 | Matt Budd | 28/06/22| |
+| TP-Link M7350 4G LTE MiFi, Portable Travel Wi-Fi | N/A | Matt Budd | 28/06/22 | |
