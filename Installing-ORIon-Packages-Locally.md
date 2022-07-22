@@ -73,6 +73,7 @@ pip install ontospy
 pip install imutils
 sudo apt install ros-noetic-octomap
 sudo apt install ros-noetic-octomap-ros
+sudo apt install ros-noetic-rviz-visual-tools
 ```
 
 **Navigation Dependencies**
