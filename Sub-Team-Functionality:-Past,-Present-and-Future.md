@@ -16,14 +16,17 @@ For the most up-to-date operational status of each sub-team, please see the sub-
 * Handle detection to enable the robot to open and close doors and drawers.
 
 #### Under Development
-* Integration and testing of new collision avoidance software.
-* Automatic GPU-enabled simulation through Docker to allow quick setup for working on manipulation tasks without the robot.
+* Surface detection and object size management to effectively place objects on surfaces.
 * Testing of all actions on real robot with competition-like tasks, identifying which tasks fail with the current system and why.
 
 #### Future Functionality/Tasks
 * Current system:
   * Enabling the robot to pick items up and put items down on the floor rather than on higher surfaces.
-  * Improve manipulation performance by offloading object detection in point clouds to HSR GPU (NVIDIA Jetson) and optimising the grasp NN architecture.
+  * Perception / manipulation of door and drawer type manipulable objects.
+* Moving all movement / collision avoidance functionality from Toyota components to the MoveIt framework
+  * [Better integration with GPD](https://ros-planning.github.io/moveit_tutorials/doc/moveit_deep_grasps/moveit_deep_grasps_tutorial.html), [other learning-based grasp pose generation](https://moveit.ros.org/deep%20learning/grasping/moveit/3d%20perception/2020/09/28/grasp-deep-learning.html#:~:text=GPD%20is%20capable%20of%20generating,novel%20objects%20from%20cluttered%20scenes.), [adding collision objects to GPD so it generates non-colliding grasps](https://bytemeta.vip/repo/atenpas/gpd/issues/126), etc.
+  * 
+
 * Review of current state-of-the-art methods and how we could make use of these.
   * E.g. starting from review papers such as https://arxiv.org/pdf/1905.06658.pdf.
   * Talking to ORI researchers with publications in this field and whether any of their work could be integrated.
