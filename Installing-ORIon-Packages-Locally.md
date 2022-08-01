@@ -59,7 +59,7 @@ sudo apt-get install openni2-utils
 ```
 sudo apt install portaudio19-dev python3-pyaudio
 sudo apt-get install python3-sphinx
-pip install spacy vosk sounddevice nltk SpeechRecognition python-Levenshtein
+pip install spacy vosk sounddevice nltk SpeechRecognition python-Levenshtein noisereduce
 ```
 
 **Semantic mapping dependencies**
