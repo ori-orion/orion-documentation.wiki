@@ -81,6 +81,11 @@ sudo apt install ros-noetic-rviz-visual-tools
 pip3 install transforms3d
 ```
 
+**Perception Dependencies**
+```
+pip install einops
+```
+
 ## Pytorch
 Our perception pipeline uses Pytorch to detect and classify objects.
 Follow the instructions on the [Pytorch website](https://pytorch.org/) to install the current stable version **using pip**. The command should look something like
