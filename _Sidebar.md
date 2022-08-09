@@ -28,6 +28,7 @@
     * [[Sub-Team-Functionality: Past, Present and Future]]
     * [[Learning SMACH]]
     * [[SMACH State Machine Register]]
+    * [[HSR Main Power Switch and Battery Charging Circuit]]
 * Troubleshooting
     * [[Setting a Ubuntu Laptop so that it doesn't suspend when the lid is closed]]
     * [[HSR Wireless Networking Issues]]
