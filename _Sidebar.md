@@ -6,6 +6,7 @@
     * [[Installing HSR Packages and Simulator Locally]]
     * [[Installing ORIon Packages Locally]]
     * [[Connecting to the HSR for Remote ROS]]
+    * [[Pulling private ORIon repositories on the HSR]]
     * [[HSR Mapping]]
     * [[HSR Move Base [NEEDS TESTING] ]]
     * [[HSR NVIDIA Jetson TK1]]
