@@ -34,5 +34,6 @@
     * [[Setting a Ubuntu Laptop so that it doesn't suspend when the lid is closed]]
     * [[HSR Wireless Networking Issues]]
 * Competitions
+    * [[Electrical Safety At RoboCup]]
     * [[Competition Manuals]]
     * [[Writing Team Description Papers]]
