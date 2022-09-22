@@ -1,7 +1,7 @@
 Electrical safety is a very important consideration when operating the HSR in new locations, especially in overseas and cluttered/chaotic environments such as the RoboCup arena in which non-UK plugs are present and adherence to proper electrical safety procedures is not guaranteed.
 
 ## Eng Sci Departmental Policy
-Use of Travel adapters is prohibited under Departmental H&S Policy. 
+**The use of Travel adapters is prohibited under Departmental H&S Policy.**
 
 Where equipment is to be used overseas, consideration needs to be made as to appropriate supply connections supply of appropriate tested adapter cables or change of plugs prior to travel. Consideration of ability to test supply prior to use (e.g., neon Tester) is to be reviewed with Electronics Workshop.
      
