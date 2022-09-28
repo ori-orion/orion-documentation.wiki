@@ -39,3 +39,4 @@
     * [[Writing Team Description Papers]]
 * Toyota Admin
     * [[Toyota Support and Contact Information]]
+    * [[Adding New Users to HSR.io]]
