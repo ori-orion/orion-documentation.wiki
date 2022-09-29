@@ -19,3 +19,5 @@
 | TP-Link 4G+ Cat6 AC1200 Wireless Dual Band Gigabit Router (Model: Archer MR600(EU)) | S/N: 22192L8001347 | Matt Budd | 28/06/22| |
 | TP-Link M7350 4G LTE MiFi, Portable Travel Wi-Fi | N/A | Matt Budd | 28/06/22 | |
 | SanDisk Extreme 1TB Portable NVMe SSD, USB-C | 2204GU401100 | Ricardo Desk Drawers | 28/06/22 | |
+| VGA monitor for use with HSR (HDMI input also) - ASUS VA27EHE - LED monitor - 27" | MBLMTJ013488 | Ricardo Desk | 29/09/22 | |
+| ViewSonic VG1655 16-inch Full HD Portable Monitor | WMM213100580 | Kim's Desk | 29/09/22  | |
