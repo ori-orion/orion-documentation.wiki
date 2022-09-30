@@ -1,3 +1,9 @@
+***
+**Reminder: You must always update this equipment tracker when you take/move items!**
+
+**No matter how temporary and/or who you think already knows!**
+***
+
 # ORIon equipment listing and locations
 
 |Item Name|Serial Number|Location|Last Updated|Notes|
@@ -20,3 +26,10 @@
 | SanDisk Extreme 1TB Portable NVMe SSD, USB-C | 2204GU401100 | Ricardo Desk Drawers | 30/09/22 | |
 | VGA monitor for use with HSR (HDMI input also) - ASUS VA27EHE - LED monitor - 27" | MBLMTJ013488 | Ricardo Desk | 29/09/22 | |
 | ViewSonic VG1655 16-inch Full HD Portable Monitor | WMM213100580 | Kim's Desk | 29/09/22  | |
+
+## Locations
+### BATLAB Storage Shelves
+Team ORIon now has equipment storage space in the ORI BATLAB shelves! Three clear plastic tubs filled with various equipment (routers, manipulation props, etc.) that are less commonly-used are now located in the BATLAB. They can be retrieved at any time, by anyone with fob access to the BATLAB (DPhils, maybe UGrads doing a 4YP with ORI). These are the tubs that were previously located under Ricardo's desk.
+
+### ORI Meeting Room
+There is also another (4th) smaller clear tub of ORIon/HSR equipment frequently used with the HSR (radio e-stop, potted plant, etc) that is permanently located on the wooden shelves in the ORI meeting room. We can add/swap things between this and the longer-term BATLAB storage as required.
