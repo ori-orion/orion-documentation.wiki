@@ -7,7 +7,7 @@ This starts the vision system running, but this may take a minute or two.
 
 You may wish to set the `$ORION_WS` environment variable to something else if not running on the Alienware.
 
-## A) Running on the HSR
+## A) Running on the Alienware Laptop with roscore on HSR
 Run `rosrun orion_recognition start_vision.tmux`. 
 
 ## B) Running in Gazebo simulation with a local roscore instance
