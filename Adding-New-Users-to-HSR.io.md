@@ -8,7 +8,7 @@ The process is now as follows:
 
 #### 1) The New User Registers at HSR.io gitlab
 Visit https://git.hsr.io/users/sign_in, click on the "Register now" button.
-Fill in the first name, last name, username, email, and password. Your username should be in the format "firstname_lastname" and your email address should be your ORI/university/college email. Click "Register" to submit your request.
+Fill in the first name, last name, username, email, and password. **Your username should be in the format "firstname_lastname"** and your email address should be your ORI/university/college email. Click "Register" to submit your request.
 
 Once you register, you will get a response saying you have signed up successfully but your account is awaiting approval from the Toyota Gitlab administrator. The next steps will address this.
 
