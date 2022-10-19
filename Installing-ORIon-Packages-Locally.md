@@ -104,7 +104,7 @@ Caffe is a dependency of gpd. Ori-orion has its own version with a few fixes to 
 * make caffe and install it into the standard `/usr/` directory so catkin can find it when building gdp
   * from the `orion_ws/src` directory, run
 ```
-git clone git@github.com:ori-orion/caffe.git
+git clone https://github.com/ori-orion/caffe.git
 cd caffe
 mkdir build
 cd build
