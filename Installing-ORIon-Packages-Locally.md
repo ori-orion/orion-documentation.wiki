@@ -60,6 +60,8 @@ sudo apt-get install openni2-utils
 sudo apt install portaudio19-dev python3-pyaudio
 sudo apt-get install python3-sphinx
 pip install spacy vosk sounddevice nltk SpeechRecognition python-Levenshtein noisereduce
+pip install pvporcupine
+pip install pvrecorder
 ```
 
 **Semantic mapping dependencies**
@@ -85,12 +87,6 @@ pip3 install transforms3d
 ```
 pip install einops
 pip install seaborn
-```
-
-**Speech Dependencies**
-```
-pip install pvporcupine
-pip install pvrecorder
 ```
 
 ## Pytorch
