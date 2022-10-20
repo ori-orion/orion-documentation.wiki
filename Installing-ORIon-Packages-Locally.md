@@ -64,8 +64,8 @@ pip install spacy vosk sounddevice nltk SpeechRecognition python-Levenshtein noi
 
 **Semantic mapping dependencies**
 ```
-pip install shapely
-pip install ontospy
+sudo apt-get install mongodb-server-core
+pip install pymongo
 ```
 
 **Manipulation dependencies**
@@ -84,6 +84,13 @@ pip3 install transforms3d
 **Perception Dependencies**
 ```
 pip install einops
+pip install seaborn
+```
+
+**Speech Dependencies**
+```
+pip install pvporcupine
+pip install pvrecorder
 ```
 
 ## Pytorch
@@ -154,13 +161,10 @@ git clone git@github.com:ori-orion/orion_hsr.git
 git clone git@github.com:ori-orion/orion_speech_recognition.git
 git clone git@github.com:ori-orion/orion_manipulation.git
 git clone git@github.com:ori-orion/orion_semantic_map.git
-git clone git@github.com:ori-orion/orion_tdp.git
 git clone git@github.com:ori-orion/orion_hsrb_manual.git
 git clone git@github.com:ori-orion/orion_recognition.git
 git clone git@github.com:ori-orion/orion_task_level_planning.git
 git clone git@github.com:ori-orion/orion_actions.git
-git clone git@github.com:ori-orion/openni2_camera.git
-git clone git@github.com:ori-orion/rgbd_launch.git
 git clone git@github.com:ori-orion/gpd.git
 git clone --recurse-submodules git@github.com:ori-orion/orion_topological.git
 git clone git@github.com:ori-orion/orion_apps.git
