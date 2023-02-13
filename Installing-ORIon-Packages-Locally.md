@@ -153,19 +153,19 @@ to stop them from being built by catkin.
 
 The following are the packages you need to install:
 ```
-git clone https://github.com/ori-orion/orion_hsr
-git clone https://github.com/ori-orion/orion_speech_recognition
-git clone https://github.com/ori-orion/orion_manipulation
-git clone https://github.com/ori-orion/orion_semantic_map
-git clone https://github.com/ori-orion/orion_hsrb_manual
-git clone https://github.com/ori-orion/orion_recognition
-git clone https://github.com/ori-orion/orion_task_level_planning
-git clone https://github.com/ori-orion/orion_actions
-git clone https://github.com/ori-orion/gpd
-git clone --recurse-submodules https://github.com/ori-orion/orion_topological
-git clone https://github.com/ori-orion/orion_apps
-git clone https://github.com/ori-orion/orion_docker
-git clone https://github.com/ori-orion/orion-documentation
+git clone https://github.com/ori-orion/orion_hsr && \
+git clone https://github.com/ori-orion/orion_speech_recognition && \
+git clone https://github.com/ori-orion/orion_manipulation && \
+git clone https://github.com/ori-orion/orion_semantic_map && \
+git clone https://github.com/ori-orion/orion_hsrb_manual && \
+git clone https://github.com/ori-orion/orion_recognition && \
+git clone https://github.com/ori-orion/orion_task_level_planning && \
+git clone https://github.com/ori-orion/orion_actions && \
+git clone https://github.com/ori-orion/gpd && \
+git clone --recurse-submodules https://github.com/ori-orion/orion_topological && \
+git clone https://github.com/ori-orion/orion_apps && \
+git clone https://github.com/ori-orion/orion_docker && \
+git clone https://github.com/ori-orion/orion-documentation && \
 git clone https://github.com/ori-orion/orion_simulation
 ```
 
