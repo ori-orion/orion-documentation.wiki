@@ -231,6 +231,9 @@ sudo apt install python3-catkin-tools python3-osrf-pycommon
 5) Uncomment Line 29 `#include "point_cloud_filtering/DetectSurface.h"`
 6) Run `catkin make` again
 
+It is most likely that this error has something to do with the order that the packages are initialised in catkin. More testing is needed.
+
+
 
 # A few more workspace set-up tasks
 ## Install nltk resources
