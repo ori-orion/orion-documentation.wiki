@@ -222,6 +222,16 @@ If you dont have python3-catkin-tooks installed yet, you can do by running:
 sudo apt install python3-catkin-tools python3-osrf-pycommon
 ```
 
+## Error: point_cloud_filtering/DetectSurface.h: No such file or directory
+
+1) Go to `~/orion_ws/src/orion_manipulation/point_cloud_filtering/include/point_cloud_filtering/surface_segmenter.h`
+2) Comment out Line 29 `#include "point_cloud_filtering/DetectSurface.h"`
+3) Run `catkin make` again
+4) You should now encounter error that say DetectSurface is missing.
+5) Uncomment Line 29 `#include "point_cloud_filtering/DetectSurface.h"`
+6) Run `catkin make` again
+
+
 # A few more workspace set-up tasks
 ## Install nltk resources
 The speech recognition package requires some additional nltk resources to be downloaded onto your computer. Run the script below to download and install them. Note that you only need to do this once. 
