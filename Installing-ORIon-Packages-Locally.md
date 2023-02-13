@@ -153,20 +153,20 @@ to stop them from being built by catkin.
 
 The following are the packages you need to install:
 ```
-git clone git@github.com:ori-orion/orion_hsr.git
-git clone git@github.com:ori-orion/orion_speech_recognition.git
-git clone git@github.com:ori-orion/orion_manipulation.git
-git clone git@github.com:ori-orion/orion_semantic_map.git
-git clone git@github.com:ori-orion/orion_hsrb_manual.git
-git clone git@github.com:ori-orion/orion_recognition.git
-git clone git@github.com:ori-orion/orion_task_level_planning.git
-git clone git@github.com:ori-orion/orion_actions.git
-git clone git@github.com:ori-orion/gpd.git
-git clone --recurse-submodules git@github.com:ori-orion/orion_topological.git
-git clone git@github.com:ori-orion/orion_apps.git
-git clone git@github.com:ori-orion/orion_docker.git
-git clone git@github.com:ori-orion/orion-documentation.git
-git clone git@github.com:ori-orion/orion_simulation.git
+git clone https://github.com/ori-orion/orion_hsr
+git clone https://github.com/ori-orion/orion_speech_recognition
+git clone https://github.com/ori-orion/orion_manipulation
+git clone https://github.com/ori-orion/orion_semantic_map
+git clone https://github.com/ori-orion/orion_hsrb_manual
+git clone https://github.com/ori-orion/orion_recognition
+git clone https://github.com/ori-orion/orion_task_level_planning
+git clone https://github.com/ori-orion/orion_actions
+git clone https://github.com/ori-orion/gpd
+git clone --recurse-submodules https://github.com/ori-orion/orion_topological
+git clone https://github.com/ori-orion/orion_apps
+git clone https://github.com/ori-orion/orion_docker
+git clone https://github.com/ori-orion/orion-documentation
+git clone https://github.com/ori-orion/orion_simulation
 ```
 
 There are also a number of branches which have a `noetic` branch. If you are using Python3 and Noetic then you'll need to checkout to `noetic` on the following branches:
