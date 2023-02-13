@@ -134,7 +134,7 @@ sudo apt install libpcl-dev
 Finally: clone, build, and install the custom ori-orion version.
 ```
 cd orion_ws/src
-git clone git@github.com:ori-orion/gpg.git
+git clone https://github.com/ori-orion/gpg
 cd gpg
 mkdir build && cd build
 cmake ..
