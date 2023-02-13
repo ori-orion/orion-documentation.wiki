@@ -21,6 +21,8 @@ These instructions were collated while reinstalling ORION components after the H
 
 ``` sudo apt-get install libgflags-dev libgoogle-glog-dev liblmdb-dev ```
 
+```sudo apt-get install ros-noetic-octomap ros-noetic-octomap-mapping ros-noetic-octomap-msgs ros-noetic-octomap-ros ros-noetic-octomap-rviz-plugins ros-noetic-octomap-server```
+
 ``` sudo pip install protobuf ```
 
 ### Caffe Installation
