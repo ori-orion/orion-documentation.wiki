@@ -23,4 +23,4 @@ This fills in the fields as one would expect.
 `orion_semantic_mapping` acts as the memory system for the robot. It performs object tracking, publishes tfs at all the objects, and stores the objects for long term storage and querying. 
 
 ### Publishing tfs
-Object tracking allows us to 
+Object tracking allows us to give a tf per object that then remains constant throughout a given run (bar object tracking issues). The tfs are then published in the global frame for all subsystems (such as manipulation) to read from.
