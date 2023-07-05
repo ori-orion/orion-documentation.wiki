@@ -1,9 +1,14 @@
 # This gives a high level description of all components within the system and the interfaces between them.
 
-Overall system architecture:
+## Main list of packages for inputs and outputs:
  - `orion_recognition`
  - `orion_semantic_mapping`
  - `orion_speech_recognition`
  - `orion_task_level_planning`
  - `orion_manipulation`
  - `[orion_topological_navigation]`
+ - `orion_apps`
+
+Information thus flows as one might expect.
+ - `orion_recognition` passes information to `orion_semantic_mapping` (essentially the memory system for the robot). 
+ - `orion_task_level_planning` then uses the information from `orion_semantic_mapping` to make decisions, manipulate the world around it using `orion_manipulation` explore further using the functionality within `orion_apps`, speak and listen using `orion_speech_recognition` and navigate. This is given in greater detail in the flow diagram for the entire system. The real question is then as to the exact nature of the interfaces between each component. 
