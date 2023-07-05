@@ -1,0 +1,1 @@
+# This gives a high level description of all components within the system and the interfaces between them.
