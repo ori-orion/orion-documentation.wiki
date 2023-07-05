@@ -24,3 +24,18 @@ This fills in the fields as one would expect.
 
 ### Publishing tfs
 Object tracking allows us to give a tf per object that then remains constant throughout a given run (bar object tracking issues). The tfs are then published in the global frame for all subsystems (such as manipulation) to read from.
+
+### Querying entries in som.
+som operates on a system of services. Overall, these services are in the format
+```
+som/<database collection name>/<action>
+```
+So for instance `som/objects/basic_query` performs the basic query functions into the objects collection on the robot. 
+
+ - Queries are essentially of the type of the object stored within them. 
+ - Any entries within this type that match their default values are then not matched against.
+ - Entries that differ from their default values will be queried against (in order to match the value given).
+ - Thus, taking the `som/objects/basic_query`, if `query.query.class_ == "bottle"` then we will get everything in the database where `class_ == "bottle"`.
+ - Time fields and num_observation fields are not matched exactly, but instead return all entities that were observed after that time (or after that particular number of observations). 
+
+The other query types of interest will be `region_query` and `relation_query`. 
