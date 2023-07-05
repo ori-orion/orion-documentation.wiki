@@ -48,3 +48,10 @@ The final thing to note here is that the names of the tfs are stored within each
 
 ## Interface provided by `orion_speech_recognition`
  
+`orion_speech_recognition` offers two intefaces:
+ - `speak_and_listen_action` an action for getting the robot to talk and then listening to the response.
+ - `hotword`, a topic that returns if a hotword is said. Not sure of the interface here, but implemented as `WaitForHotwordState` within `orion_task_level_planning`.
+
+## Interface provided by `orion_manipulation`
+
+A lot of interfaces are given by this, and a lot of actions. 
