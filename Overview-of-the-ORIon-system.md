@@ -12,3 +12,10 @@
 Information thus flows as one might expect.
  - `orion_recognition` passes information to `orion_semantic_mapping` (essentially the memory system for the robot). 
  - `orion_task_level_planning` then uses the information from `orion_semantic_mapping` to make decisions, manipulate the world around it using `orion_manipulation` explore further using the functionality within `orion_apps`, speak and listen using `orion_speech_recognition` and navigate. This is given in greater detail in the flow diagram for the entire system. The real question is then as to the exact nature of the interfaces between each component. 
+
+## Interface given by `orion_recognition`:
+
+`orion_recognition` publishes a topic of type `orion_actions/DetectionArray.msg` to `/vision/bbox_detections`.
+This fills in the fields as one would expect.
+
+## Interface given by `orion_
