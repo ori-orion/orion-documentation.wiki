@@ -1,6 +1,7 @@
 ## Table of Contents
 * Project Workflow
     * [[Job and Issue Tracking System]]
+    * [[Overview of the ORIon system]]
 * How To
     * [[Running the Documentation Wiki on a Local Machine]]
     * [[Installing HSR Packages and Simulator Locally]]
