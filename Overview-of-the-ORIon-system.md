@@ -18,4 +18,9 @@ Information thus flows as one might expect.
 `orion_recognition` publishes a topic of type `orion_actions/DetectionArray.msg` to `/vision/bbox_detections`.
 This fills in the fields as one would expect.
 
-## Interface given by `orion_
+## Interface given by `orion_semantic_mapping`
+
+`orion_semantic_mapping` acts as the memory system for the robot. It performs object tracking, publishes tfs at all the objects, and stores the objects for long term storage and querying. 
+
+### Publishing tfs
+Object tracking allows us to 
