@@ -38,4 +38,13 @@ So for instance `som/objects/basic_query` performs the basic query functions int
  - Thus, taking the `som/objects/basic_query`, if `query.query.class_ == "bottle"` then we will get everything in the database where `class_ == "bottle"`.
  - Time fields and num_observation fields are not matched exactly, but instead return all entities that were observed after that time (or after that particular number of observations). 
 
-The other query types of interest will be `region_query` and `relation_query`. 
+The other query types of interest will be `region_query` and `relational_query`. 
+
+The `region_query` relies on the setting up of regions which can both be useful and annoying. However, it will then (theoretically) return objects only from the region specified. These entries also last from run to run unless the `som/<>/delete_entries` service is used.
+
+The relational query matches against relations. The query will look for combinations matching [obj1] is [relation] [obj2]. So if you let relation be above, then it will return every object pair such that obj1 is above obj2. `obj1.class_=="bottle"` and `relation.above==True` will return all pairs of bottles and entities that are below obj2. Useful, but not used in the code anywhere.
+
+The final thing to note here is that the names of the tfs are stored within each entry, under the field `tf_name`. Again, this is useful, as this is the input that manipulation often uses.
+
+## Interface provided by `orion_speech_recognition`
+ 
